@@ -18,3 +18,8 @@ coverage/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# 导入生成的课件文件
+storage/
+*.tsbuildinfo
+next-env.d.ts
