@@ -9,7 +9,10 @@
 - 免费课件直接打开上课，可全屏；付费课件只能看预览，课件文件由服务器拦住
 - 帮助页可以检测教室设备是否流畅
 
-登录、付款、我的课件目前只有占位页，下载和后台还没有做。
+- 邮箱注册和登录、支付宝付款、兑换码、用名额解锁、我的课件
+- 管理页 `/admin`：生成兑换码、改价格、查用户和订单、退款后收回权益
+
+离线下载、网页上传课件还没有做。
 
 ## 运行
 
@@ -37,15 +40,25 @@ npm start                          # http://localhost:3010
 bash /www/courseware/current/deploy/install.sh
 ```
 
-两个脚本都可以重复运行，失败时自动撤回。
+三个脚本都可以重复运行。
 
 - `deploy/install.sh`：安装或更新。只写 `/www/courseware`，只管理 PM2 里的 `courseware-web`（端口 3010），新版本检查通过才切换，保留最近两个版本。
 - `deploy/domain.sh`：接 `kj.nailaobao.top` 和 HTTPS，只需运行一次。只新增 `/etc/nginx/sites-enabled/zz-courseware.conf`。文件名必须排在 `default` 后面，否则会抢走英语网站的默认站点位置。
+
+- `deploy/config.sh`：填写 ZPay、发信邮箱和管理员邮箱，存到服务器的 `/www/courseware/env`（仅 root 可读）。
+
+用户、订单、兑换码都在 `/www/courseware/data/app.db`（SQLite），更新网站不会动它。每天自动备份到 `data/backup/`，留 14 份。**备份目前和网站在同一台服务器，正式收费前要再存一份到 OSS。**
+
+### 付款规则
+
+付款通知 `/pay/notify` 核对签名、商户号、订单号和金额，全部一致才发放，重复通知只发一次。通知没到时，付款结果页会主动向 ZPay 查单。规则都在 `lib/shop.ts` 和 `lib/zpay.ts`，对应测试在 `scripts/test-shop.mjs`。
 
 ## 常改的地方
 
 | 想改什么 | 位置 |
 |---|---|
+| 联系方式 | `content/settings.json` 的 `contact`，会显示在帮助页和购买说明 |
+| 套餐价格 | 管理页 `/admin` |
 | 网站名称、上架名单、免费课件 | `content/settings.json`。`show` 是上架名单，写成 `[]` 就是全部 46 个；改了名单要重新导入，再构建 |
 | 谁能打开课件 | `lib/access.ts` |
 | 新增课件、教材和封面 | `scripts/sources.mjs`、`content/covers/`。先把 `show` 改成 `[]` 重新导入一次，更新目录。左侧栏按课件里的教材信息自动生成 |
