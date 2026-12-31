@@ -25,6 +25,13 @@ npm start                          # http://localhost:3010
 
 重新构建后必须重启网站，否则页面会丢失样式。
 
+## 部署到服务器
+
+两个脚本都可以重复运行，失败时自动撤回。
+
+- `deploy/install.sh`：安装或更新。只写 `/www/courseware`，只管理 PM2 里的 `courseware-web`（端口 3010），新版本检查通过才切换，保留最近两个版本。
+- `deploy/domain.sh`：接 `kj.nailaobao.top` 和 HTTPS，只需运行一次。只新增 `/etc/nginx/sites-enabled/zz-courseware.conf`。文件名必须排在 `default` 后面，否则会抢走英语网站的默认站点位置。
+
 ## 常改的地方
 
 | 想改什么 | 位置 |
