@@ -9,7 +9,10 @@ NEED_MEM=${NEED_MEM:-900} NEED_DISK=${NEED_DISK:-4000}
 say() { echo; echo "== $* =="; }
 fail() { echo; echo "【没有完成】$*"; echo "其他网站没有受影响。把上面的输出发给 Claude 即可。"; exit 1; }
 trap 'fail "第 $LINENO 行出错"' ERR
-retry() { for i in 1 2 3; do "$@" && return 0; echo "第 $i 次没成功，稍后重试"; sleep 5; done; return 1; }
+retry() { for i in 1 2 3 4 5 6 7 8; do "$@" && return 0; echo "第 $i 次没成功，稍后重试"; sleep 5; done; return 1; }
+# 国内连 GitHub 容易断：改用 HTTP/1.1，30 秒几乎没有速度就断开重试
+export GIT_CONFIG_COUNT=3 GIT_CONFIG_KEY_0=http.version GIT_CONFIG_VALUE_0=HTTP/1.1 \
+  GIT_CONFIG_KEY_1=http.lowSpeedLimit GIT_CONFIG_VALUE_1=1000 GIT_CONFIG_KEY_2=http.lowSpeedTime GIT_CONFIG_VALUE_2=30
 
 say "1/6 检查服务器"
 for c in git node npm pm2 curl; do command -v $c >/dev/null || fail "缺少 $c"; done
@@ -48,6 +51,14 @@ cat > "$SRC/.git/info/sparse-checkout" <<'P'
 /五上科学/**/*.html
 P
 retry git -C "$SRC" fetch -q --depth 1 origin HEAD || fail "课件更新失败"
+# 逐个下载，断线后只补没下完的那个
+WANT='九下化学/(成品/|lessons\.json$|选题/全册分配\.json$|src/[^/]+/[^/]+/data\.json$)|电磁感应·实验课堂 2\.1/(电磁感应 2\.1\.html$|效果图/)|(八上物理|七上数学|五上科学)/.*\.html$'
+total=0 n=0; list=$(git -C "$SRC" -c core.quotepath=false ls-tree -r FETCH_HEAD | sed 's/^[0-9]* blob //' | grep -aP "^[0-9a-f]+\t(?:$WANT)" || true)
+total=$(grep -c . <<<"$list"); [ "$total" -gt 50 ] || fail "课件清单不完整，只有 $total 个文件"
+while IFS=$'\t' read -r sha path; do
+  n=$((n+1)); printf '  %d/%d %s\n' "$n" "$total" "${path##*/}"
+  retry git -C "$SRC" cat-file blob "$sha" </dev/null >/dev/null || fail "网络一直不通，稍后重新运行同一条命令会接着下载"
+done <<<"$list"
 retry git -C "$SRC" checkout -q --detach FETCH_HEAD || fail "课件下载没有完成，重新运行一次会继续"
 touch "$SRC/.ready"; du -sh "$SRC"
 
