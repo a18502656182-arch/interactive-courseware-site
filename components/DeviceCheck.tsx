@@ -42,7 +42,7 @@ export function DeviceCheck() {
   }
 
   return <div className="device">
-    <button className="btn dark" onClick={run} disabled={busy}>{busy ? '检测中，约 2 秒' : '开始检测'}</button>
+    <button className="btn" onClick={run} disabled={busy}>{busy ? '检测中，约 2 秒' : '开始检测'}</button>
     <div role="status">{r && <><strong className={r.ok ? 'ok' : 'bad'}>{r.title}</strong><p>{r.text}</p>{r.gpu && <p className="gpu">显卡：{r.gpu}</p>}</>}</div>
   </div>
 }

@@ -3,8 +3,8 @@ import { siteName } from '@/lib/catalog'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: { default: `${siteName} · 初中化学与高中物理 3D 课件`, template: `%s · ${siteName}` },
-  description: '打开浏览器就能上课的 3D 互动课件，覆盖人教版九年级下册化学，可拖动、可改条件、可逐步讲解。'
+  title: { default: `${siteName} · 教材同步互动课件`, template: `%s · ${siteName}` },
+  description: '和教材同步的互动课件，打开浏览器就能上课。覆盖初中化学、物理等科目，可以拖动器材、改变条件、逐步讲解。'
 }
 
 export default function Layout({ children }: { children: React.ReactNode }) {

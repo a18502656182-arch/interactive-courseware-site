@@ -1,68 +1,93 @@
 'use client'
-import Link from 'next/link'
+import { useSearchParams } from 'next/navigation'
 import { useEffect, useMemo, useState } from 'react'
-import type { Courseware } from '@/lib/catalog'
+import { groupOf, type Courseware } from '@/lib/catalog'
+import { Card } from './Card'
+import { Header } from './Header'
+import { Icon, type IconName } from './Icon'
 
-type Subject = { id: string; name: string; book: string }
-type State = { q: string; subject: string; section: string; free: boolean }
-
+type State = { q: string; topic: boolean; stage: string; group: string; volume: string; section: string; price: string; view: string }
+const icons: Record<string, IconName> = { 化学: 'flask-conical', 物理: 'atom', 数学: 'pi', 科学: 'microscope' }
 const plain = (s: string) => s.toLowerCase().replace(/[\s·、，。？《》（）()]/g, '')
+const uniq = <T,>(a: T[]) => [...new Set(a)]
+const none = { topic: false, group: '', volume: '', section: '' }
 
-export function Catalog({ items, subjects, start }: { items: Courseware[]; subjects: Subject[]; start: State }) {
-  const [s, set] = useState<State>(start)
+export function Catalog({ items }: { items: Courseware[] }) {
+  // 直接读网址，从课件页返回时才能还原刚才的筛选
+  const query = useSearchParams(), get = (k: string) => query.get(k) ?? ''
+  const [s, set] = useState<State>(() => ({ q: get('q'), topic: get('topic') === '1', stage: get('stage'), group: get('group'), volume: get('volume'), section: get('section'), price: get('price'), view: get('view') }))
+  const [filter, setFilter] = useState(false) // 手机上筛选区默认收起
   const change = (part: Partial<State>) => set(old => ({ ...old, ...part }))
 
-  // 筛选条件写进网址，刷新、收藏、发给同事都能还原
+  // 筛选条件写进网址，刷新、返回、发给同事都能还原
   useEffect(() => {
     const p = new URLSearchParams()
-    if (s.q.trim()) p.set('q', s.q.trim())
-    if (s.subject) p.set('subject', s.subject)
-    if (s.section) p.set('section', s.section)
-    if (s.free) p.set('free', '1')
+    for (const k of ['q', 'stage', 'group', 'volume', 'section', 'price', 'view'] as const) if (s[k].trim()) p.set(k, s[k].trim())
+    if (s.topic) p.set('topic', '1')
     const url = p.size ? `/?${p}` : '/'
-    if (url !== location.pathname + location.search) history.replaceState(history.state, '', url + location.hash)
+    if (url !== location.pathname + location.search) history.replaceState(history.state, '', url)
   }, [s])
 
-  const index = useMemo(() => items.map(c => plain([c.title, c.section, c.lesson, c.summary, subjects.find(x => x.id === c.subject)?.name, ...c.scenes.flatMap(x => [x.name, x.question])].join(' '))), [items, subjects])
+  const groups = useMemo(() => uniq(items.map(groupOf)).map(name => {
+    const all = items.filter(c => groupOf(c) === name)
+    return { name, stage: all[0].stage, subject: all[0].subject, count: all.length, volumes: uniq(all.map(c => c.volume)).map(v => {
+      const l = all.filter(c => c.volume === v)
+      return { name: v, version: l[0].version, sections: uniq(l.filter(c => !c.topic).map(c => c.section)) }
+    }) }
+  }), [items])
+  // 科目少时默认全部展开；多了以后只展开前两个和正在看的那个
+  const [open, setOpen] = useState<string[]>(() => uniq([...groups.slice(0, 2).map(g => g.name), s.group]))
+  const toggle = (name: string) => setOpen(o => o.includes(name) ? o.filter(x => x !== name) : [...o, name])
+
+  const index = useMemo(() => new Map(items.map(c => [c.slug, plain([c.title, groupOf(c), c.version, c.volume, c.section, c.lesson, c.summary, ...c.scenes.flatMap(x => [x.name, x.question])].join(' '))])), [items])
   const words = s.q.split(/\s+/).map(plain).filter(Boolean)
-  const base = items.filter((c, i) => (!s.free || c.free) && words.every(w => index[i].includes(w)))
-  const shown = base.filter(c => (!s.subject || c.subject === s.subject) && (!s.section || c.section === s.section))
-  const sections = [...new Set(items.filter(c => !s.subject || c.subject === s.subject).map(c => c.section))]
-  const groups = sections.map(name => ({ name, list: shown.filter(c => c.section === name) })).filter(g => g.list.length)
-  const count = (f: (c: Courseware) => boolean) => base.filter(f).length
+  const shown = items.filter(c => words.every(w => index.get(c.slug)!.includes(w))
+    && (!s.price || c.free === (s.price === 'free')) && (!s.stage || c.stage === s.stage) && (!s.topic || c.topic)
+    && (!s.group || groupOf(c) === s.group) && (!s.volume || c.volume === s.volume) && (!s.section || c.section === s.section))
+  if (!s.group && !words.length) shown.sort((a, b) => Number(b.free) - Number(a.free))
 
-  return <main id="catalog" className="wrap catalog">
-    <div className="search">
-      <label htmlFor="q" className="sr">搜索课件</label>
-      <input id="q" type="search" value={s.q} placeholder="搜课题、实验或问题，例如 溶解度、酸碱" onChange={e => change({ q: e.target.value })} />
-      <label className="check" htmlFor="free"><input id="free" type="checkbox" checked={s.free} onChange={e => change({ free: e.target.checked })} />只看免费</label>
-    </div>
+  const stages = uniq(items.map(c => c.stage)).sort((a, b) => '小初高'.indexOf(a[0]) - '小初高'.indexOf(b[0]))
+  const title = s.section || (s.group ? `${s.group}${s.volume ? ' ' + s.volume : ''}` : s.topic ? '专题课件' : s.stage ? `${s.stage}课件` : '全部课件')
 
-    <div className="tabs" role="group" aria-label="学科">
-      <button aria-pressed={!s.subject} onClick={() => change({ subject: '', section: '' })}>全部学科<small>{base.length}</small></button>
-      {subjects.map(x => <button key={x.id} aria-pressed={s.subject === x.id} onClick={() => change({ subject: x.id, section: '' })}>{x.name}<small>{count(c => c.subject === x.id)}</small></button>)}
-    </div>
-
-    <div className="body">
-      <aside aria-label="章节">
-        <button aria-pressed={!s.section} onClick={() => change({ section: '' })}>全部章节</button>
-        {sections.map(x => <button key={x} aria-pressed={s.section === x} onClick={() => change({ section: x })}><span>{x}</span><small>{count(c => c.section === x)}</small></button>)}
-      </aside>
-      <div>
-        <p className="sr" role="status">找到 {shown.length} 个课件</p>
-        {groups.map(g => {
-          const subject = subjects.find(x => x.id === g.list[0].subject)
-          return <section key={g.name}>
-            <h2>{g.name}<small>{subject?.name} · {subject?.book}</small></h2>
-            <ul className="cards">{g.list.map(c => <li key={c.slug}><Link href={`/k/${c.slug}`}>
-              <img src={`/media/${c.slug}/cover.webp`} width={640} height={400} alt="" loading="lazy" />
-              <div><h3>{c.title}</h3><p>{c.lesson} · {c.scenes.length} 个场景{c.free && <b>免费</b>}</p></div>
-            </Link></li>)}</ul>
-          </section>
+  return <>
+    <Header active={s.topic ? 'topic' : 'find'} onTopic={topic => change({ ...none, stage: '', q: '', price: '', topic })}
+      search={<div className="find" role="search"><Icon name="search" /><input id="q" type="search" value={s.q} aria-label="搜索课件" placeholder="搜索课件、知识点或教材" onChange={e => change({ q: e.target.value, ...none, stage: '' })} /></div>} />
+    <div className="shell">
+      <button className="filter" aria-expanded={filter} onClick={() => setFilter(!filter)}><Icon name="library" /><span>{s.group || s.topic || s.stage ? title : '按教材筛选'}</span><Icon name="chevron-down" /></button>
+      <aside aria-label="按教材筛选" className={filter ? 'show' : undefined}>
+        <button className="all" aria-pressed={!s.group && !s.topic && !s.stage} onClick={() => change({ ...none, stage: '' })}><Icon name="library" /><span>全部课件</span><small>{items.length}</small></button>
+        <div className="seg" role="group" aria-label="学段">{['', ...stages].map(x => <button key={x} aria-pressed={s.stage === x} onClick={() => change({ ...none, stage: x })}>{x || '全部'}</button>)}</div>
+        {groups.filter(g => !s.stage || g.stage === s.stage).map(g => {
+          const on = s.group === g.name, isOpen = open.includes(g.name)
+          const volume = g.volumes.find(v => on && v.name === s.volume) ?? g.volumes[0]
+          return <div className="group" key={g.name}>
+            <div className="name">
+              <button aria-pressed={on && !s.section} onClick={() => { change({ ...none, group: g.name }); if (!isOpen) toggle(g.name) }}><Icon name={icons[g.subject] ?? 'book-marked'} /><span>{g.name}</span><small>{g.count}</small></button>
+              <button className="fold" aria-expanded={isOpen} aria-label={`${isOpen ? '收起' : '展开'}${g.name}`} onClick={() => toggle(g.name)}><Icon name="chevron-down" /></button>
+            </div>
+            {isOpen && <>
+              {g.volumes.length > 1
+                ? <label className="vol"><span className="sr">{g.name}的教材</span><select id={`vol-${g.name}`} value={volume.name} onChange={e => change({ ...none, group: g.name, volume: e.target.value })}>{g.volumes.map(v => <option key={v.name} value={v.name}>{v.version} · {v.name}</option>)}</select></label>
+                : <p>{volume.version} · {volume.name}</p>}
+              <ul>{volume.sections.map(x => { const [no, ...rest] = x.split(' '); return <li key={x}><button aria-pressed={on && s.section === x} onClick={() => { change({ ...none, group: g.name, volume: volume.name, section: x }); setFilter(false) }}>{rest.length ? <><i>{no}</i>{rest.join(' ')}</> : no}</button></li> })}</ul>
+            </>}
+          </div>
         })}
-        {!shown.length && <div className="none"><h2>没有找到课件</h2><p>换个说法试试，或者清除筛选条件。</p><button className="btn dark" onClick={() => set({ q: '', subject: '', section: '', free: false })}>清除筛选</button></div>}
-        {s.subject === 'phys-high' && shown.length > 0 && <p className="soon">高中物理的其他章节还在整理，完成后会加到这里。</p>}
-      </div>
+        <button className="topic" aria-pressed={s.topic} onClick={() => change({ ...none, stage: '', topic: true })}><Icon name="folders" /><span>专题课件</span><Icon name="chevron-right" /></button>
+      </aside>
+      <main>
+        <div className="bar">
+          <h1>{title}</h1><p role="status">共 {shown.length} 个课件</p>
+          <div className="price" role="group" aria-label="价格">{[['', '全部'], ['free', '免费'], ['paid', '付费']].map(([v, n]) => <button key={v} aria-pressed={s.price === v} onClick={() => change({ price: v })}>{n}</button>)}</div>
+          <div className="view" role="group" aria-label="显示方式">
+            <button aria-pressed={!s.view} aria-label="卡片" title="卡片" onClick={() => change({ view: '' })}><Icon name="layout-grid" /></button>
+            <button aria-pressed={s.view === 'list'} aria-label="列表" title="列表" onClick={() => change({ view: 'list' })}><Icon name="list" /></button>
+          </div>
+        </div>
+        {shown.length
+          ? <div className={s.view === 'list' ? 'cards rows' : 'cards'}>{shown.map(c => <Card key={c.slug} c={c} inBook={!!s.group} />)}</div>
+          : <div className="none"><h2>没有找到课件</h2><p>换个说法试试，或者清除筛选条件。</p><button className="btn" onClick={() => set({ ...none, q: '', stage: '', price: '', view: s.view })}>清除筛选</button></div>}
+      </main>
     </div>
-  </main>
+  </>
 }

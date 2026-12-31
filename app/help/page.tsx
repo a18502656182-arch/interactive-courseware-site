@@ -6,8 +6,9 @@ export const metadata: Metadata = { title: '使用帮助' }
 
 export default function Help() {
   return <>
-    <div className="hero slim"><Header /><div className="wrap lead one"><div><h1>使用帮助</h1><p>上课前先用教室里的电脑或大屏打开这一页，检查能不能流畅运行。</p></div></div></div>
+    <Header active="help" />
     <main className="wrap prose">
+      <h1>使用帮助</h1><p>上课前先用教室里的电脑或大屏打开这一页，检查能不能流畅运行。</p>
       <section><h2>检测这台设备</h2><DeviceCheck /></section>
       <section><h2>需要什么设备</h2>
         <p>建议使用 Chrome、Edge 或其他内核较新的浏览器，版本在 110 以上。360、QQ 等浏览器请切换到极速模式。</p>
