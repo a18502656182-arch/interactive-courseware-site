@@ -16,6 +16,6 @@ export function Header({ active, search, onTopic }: Props) {
       onClick={onTopic && (id === 'find' || id === 'topic') ? () => onTopic(id === 'topic') : undefined}>{name}</Link>)}</nav>
     {search ?? <form className="find" action="/" role="search"><Icon name="search" /><input id="q" name="q" type="search" aria-label="搜索课件" placeholder="搜索课件、知识点或教材" /></form>}
     <Link href="/help" className="help" aria-current={active === 'help' ? 'page' : undefined}><Icon name="headphones" /><span>帮助</span></Link>
-    {me ? <Link href="/mine" className="btn soft" title={me.email}>{me.forever ? '永久会员' : `剩 ${me.credits} 个名额`}</Link> : <Link href="/login" className="btn">登录 / 注册</Link>}
+    {me ? <Link href="/mine" className="btn soft" title={me.name}>{me.label}</Link> : <Link href="/login" className="btn">登录 / 注册</Link>}
   </header>
 }

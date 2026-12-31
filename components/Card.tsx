@@ -6,8 +6,8 @@ import { useMe } from './User'
 
 export function Tag({ c }: { c: Courseware }) {
   const me = useMe()
-  if (!c.free && me && (me.forever || me.slugs.includes(c.slug))) return <span className="tag free">已解锁</span>
-  return <span className={c.free ? 'tag free' : 'tag paid'}>{c.free ? '免费' : '付费'}</span>
+  if (!c.free && me?.member) return <span className="tag free">会员可用</span>
+  return <span className={c.free ? 'tag free' : 'tag paid'}>{c.free ? '免费' : '会员'}</span>
 }
 
 /** inBook：已经选了某一科时，不再重复教材名，改为显示单元和课题 */

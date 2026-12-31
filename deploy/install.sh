@@ -82,4 +82,4 @@ ls -1d "$BASE"/releases/*/ | sort | head -n -2 | while read -r d; do [ "$(readli
 trap - ERR
 pm2 ls; free -m | head -2
 echo; echo "【安装完成】网站已在运行（端口 $PORT）。用户和订单数据在 $BASE/data，更新网站不会动它。"
-[ -f "$BASE/env" ] || echo "还没有填写付款和邮箱配置，运行：bash $BASE/current/deploy/config.sh"
+[ -f "$BASE/env" ] || echo "还没有填写付款配置和管理员账号，运行：bash $BASE/current/deploy/config.sh"

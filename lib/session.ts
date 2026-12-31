@@ -15,15 +15,17 @@ export async function setSession(token: string) {
 }
 export async function clearSession() { (await cookies()).delete(COOKIE) }
 
+/** 记住这台设备上最近一笔订单，没登录的人关掉页面后还能找回兑换码 */
+export async function rememberOrder(no: string) {
+  (await cookies()).set('zy_order', no, { httpOnly: true, secure, sameSite: 'lax', path: '/', maxAge: 30 * 86400 })
+}
+export const lastOrder = async () => (await cookies()).get('zy_order')?.value
+
 export async function needUser(next: string) {
   return await currentUser() ?? redirect(`/login?next=${encodeURIComponent(next)}`)
 }
 
-/** 管理员：邮箱在服务器配置的名单里，并且用验证码验证过。没验证过的不算，防止别人抢先用你的邮箱注册。 */
-export async function isAdmin() {
-  const u = await currentUser()
-  return !!u?.verified && (process.env.ADMIN_EMAILS ?? '').toLowerCase().split(/[,\s]+/).filter(Boolean).includes(u.email)
-}
+export const isAdmin = async () => !!(await currentUser())?.admin
 
 /** Nginx 会用访客的真实地址覆盖 X-Real-IP */
 export const clientIp = async () => (await headers()).get('x-real-ip') ?? 'local'

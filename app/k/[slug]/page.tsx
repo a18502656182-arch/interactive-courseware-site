@@ -5,9 +5,6 @@ import { Card, Tag } from '@/components/Card'
 import { Header } from '@/components/Header'
 import { Icon } from '@/components/Icon'
 import { canOpen } from '@/lib/access'
-import { currentUser } from '@/lib/session'
-import { access } from '@/lib/shop'
-import { Unlock } from '@/components/Forms'
 import { cover, coursewares, find, groupOf } from '@/lib/catalog'
 
 type Props = { params: Promise<{ slug: string }> }
@@ -20,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Page({ params }: Props) {
   const c = find((await params).slug)
   if (!c) notFound()
-  const open = await canOpen(c.slug), group = groupOf(c), user = await currentUser(), credits = user ? access(user.id).credits : 0
+  const open = await canOpen(c.slug), group = groupOf(c)
   const near = coursewares.filter(x => groupOf(x) === group && x.section === c.section && x.slug !== c.slug).slice(0, 3)
   const link = (o: Record<string, string>) => '/?' + new URLSearchParams(o)
   return <>
@@ -38,7 +35,7 @@ export default async function Page({ params }: Props) {
           <dl><dt>教材</dt><dd>{c.version} {group} {c.volume}</dd><dt>位置</dt><dd>{c.section} · {c.lesson}</dd>{c.scenes.length > 0 && <><dt>内容</dt><dd>{c.scenes.length} 个互动场景</dd></>}</dl>
           {open
             ? <Link className="btn big" href={`/play/${c.slug}`}><Icon name="play" />打开课件</Link>
-            : <>{credits > 0 ? <Unlock slug={c.slug} credits={credits} /> : <Link className="btn big" href="/buy"><Icon name="lock" />解锁课件</Link>}{c.scenes.length > 0 && <p className="note">解锁前可以先看下面的场景预览</p>}</>}
+            : <><Link className="btn big" href="/buy"><Icon name="lock" />开通会员后可用</Link>{c.scenes.length > 0 && <p className="note">开通前可以先看下面的场景预览</p>}</>}
         </div>
       </div>
       {c.scenes.length > 0 && <><h2>场景预览</h2>

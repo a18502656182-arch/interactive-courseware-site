@@ -78,7 +78,7 @@ export function Catalog({ items }: { items: Courseware[] }) {
       <main>
         <div className="bar">
           <h1>{title}</h1><p role="status">共 {shown.length} 个课件</p>
-          <div className="price" role="group" aria-label="价格">{[['', '全部'], ['free', '免费'], ['paid', '付费']].map(([v, n]) => <button key={v} aria-pressed={s.price === v} onClick={() => change({ price: v })}>{n}</button>)}</div>
+          <div className="price" role="group" aria-label="价格">{[['', '全部'], ['free', '免费'], ['paid', '会员']].map(([v, n]) => <button key={v} aria-pressed={s.price === v} onClick={() => change({ price: v })}>{n}</button>)}</div>
           <div className="view" role="group" aria-label="显示方式">
             <button aria-pressed={!s.view} aria-label="卡片" title="卡片" onClick={() => change({ view: '' })}><Icon name="layout-grid" /></button>
             <button aria-pressed={s.view === 'list'} aria-label="列表" title="列表" onClick={() => change({ view: 'list' })}><Icon name="list" /></button>
