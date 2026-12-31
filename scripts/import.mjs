@@ -42,11 +42,11 @@ for (const l of json(join(chem, 'lessons.json'))) {
   if (!shown(slug)) continue
   done++
   const r = split(join(chem, '成品', l.filename), files, { name: slug })
+  await pictures(slug, l.scenes.map((_, i) => ({ file: join(r.dir, r.stills[`${i}-0`]) })), COVER[l.code])
+  if (partial) continue
   const head = /人教版([^<]*)</.exec(readFileSync(join(r.dir, 'index.html'), 'utf8'))[1].split(/[／/·\s]+/).filter(Boolean)
   const src = readdirSync(join(chem, 'src')).map(d => join(chem, 'src', d, l.code, 'data.json')).find(existsSync)
   const data = src ? json(src) : []
-  await pictures(slug, l.scenes.map((_, i) => ({ file: join(r.dir, r.stills[`${i}-0`]) })), COVER[l.code])
-  if (partial) continue
   const unit = UNITS[head[0]]
   catalog.push({
     slug, title: l.title, stage: '初中', subject: '化学', version: '人教版', volume: '九年级下册', topic: !unit, section: unit || '工业专题', lesson: unit ? head.slice(1).join(' ') : '专题',
