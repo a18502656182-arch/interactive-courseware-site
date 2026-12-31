@@ -5,7 +5,8 @@ import { readFileSync, readdirSync } from 'node:fs'
 import assert from 'node:assert/strict'
 
 const PORT = 3099, base = `http://127.0.0.1:${PORT}`
-const catalog = JSON.parse(readFileSync('content/catalog.json')), { free } = JSON.parse(readFileSync('content/settings.json'))
+const { free, show } = JSON.parse(readFileSync('content/settings.json')), all = JSON.parse(readFileSync('content/catalog.json'))
+const catalog = all.filter(c => !show.length || show.includes(c.slug)), hidden = all.filter(c => !catalog.includes(c))
 const app = spawn(process.execPath, ['node_modules/next/dist/bin/next', 'start', '-p', String(PORT)], { stdio: 'ignore' })
 // 不用 fetch，避免它提前把 ../ 这类路径整理掉
 const get = (path, headers = {}) => new Promise((ok, no) => request(base + '/', { path, headers }, r => {
@@ -15,6 +16,7 @@ const get = (path, headers = {}) => new Promise((ok, no) => request(base + '/', 
 try {
   for (let i = 0; ; i++) try { await get('/help'); break } catch (e) { if (i > 60) throw e; await new Promise(r => setTimeout(r, 150)) }
 
+  for (const s of show) assert(all.some(c => c.slug === s), '上架名单里有不存在的课件 ' + s)
   const slugs = new Set(catalog.map(c => c.slug))
   assert.equal(slugs.size, catalog.length, '网址名称重复')
   for (const s of free) assert(slugs.has(s), '免费名单里有不存在的课件 ' + s)
@@ -36,6 +38,11 @@ try {
       assert(!page.body.toString().includes(`/files/${c.slug}`), '介绍页泄露了课件地址')
     }
   }))
+
+  for (const c of hidden) {
+    assert(!home.includes(`/k/${c.slug}`), '首页出现了没上架的 ' + c.slug)
+    assert.equal((await get(`/k/${c.slug}`)).status, 404); assert.notEqual((await get(`/files/${c.slug}/index.html`)).status, 200)
+  }
 
   const paid = catalog.find(c => !free.includes(c.slug)).slug
   for (const p of [`/files/shared/../${paid}/index.html`, `/files/shared/..%2f${paid}/index.html`, `/files/shared/%2e%2e/${paid}/index.html`, `/files/${paid.toUpperCase()}/index.html`, `/files//${paid}/index.html`, `/media/../files/${paid}/index.html`, `/media/..%2ffiles%2f${paid}/index.html`, '/files/..%2f..%2fpackage.json', '/media/..%5c..%5cpackage.json', '/files/shared', '/files/%00/index.html', '/k/none', '/play/none']) {

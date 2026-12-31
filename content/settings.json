@@ -1,4 +1,16 @@
 {
   "siteName": "知演课堂",
+  "show": [
+    "chem-9b-j03",
+    "chem-9b-j05",
+    "chem-9b-j12",
+    "chem-9b-j17",
+    "chem-9b-j22",
+    "chem-9b-j25",
+    "chem-9b-s01",
+    "phys-8a-reflection",
+    "phys-8a-dispersion",
+    "phys-em-induction"
+  ],
   "free": ["chem-9b-j12", "chem-9b-j22", "phys-em-induction"]
 }

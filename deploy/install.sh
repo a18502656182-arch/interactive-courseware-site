@@ -5,7 +5,7 @@ set -euo pipefail
 BASE=${BASE:-/www/courseware} PORT=${PORT:-3010} NAME=${NAME:-courseware-web} BRANCH=${BRANCH:-claude/site-plan}
 SITE_REPO=${SITE_REPO:-https://github.com/a18502656182-arch/interactive-courseware-site.git}
 LESSON_REPO=${LESSON_REPO:-https://github.com/a18502656182-arch/html-interactive-lessons.git}
-NEED_MEM=${NEED_MEM:-900} NEED_DISK=${NEED_DISK:-4000}
+NEED_MEM=${NEED_MEM:-900} NEED_DISK=${NEED_DISK:-3000}
 say() { echo; echo "== $* =="; }
 fail() { echo; echo "【没有完成】$*"; echo "其他网站没有受影响。把上面的输出发给 Claude 即可。"; exit 1; }
 trap 'fail "第 $LINENO 行出错"' ERR
@@ -31,30 +31,20 @@ NEW="$BASE/releases/$(date +%Y%m%d-%H%M%S)"
 retry git clone -q --depth 1 -b "$BRANCH" "$SITE_REPO" "$NEW" || fail "网站程序下载失败"
 echo "版本 $(git -C "$NEW" log -1 --format='%h %s')"
 
-say "3/6 下载课件，首次约 560 MB，请耐心等待"
+say "3/6 下载课件，只下载要上架的"
 SRC="$BASE/lessons"
 if [ ! -f "$SRC/.ready" ]; then
   [ -d "$SRC/.git" ] || retry git clone -q --depth 1 --filter=blob:none --no-checkout "$LESSON_REPO" "$SRC" || fail "课件下载失败"
 fi
-# 直接写规则文件，新旧版本的 Git 都支持
-git -C "$SRC" config core.sparseCheckout true; git -C "$SRC" config core.sparseCheckoutCone false
-mkdir -p "$SRC/.git/info"
-cat > "$SRC/.git/info/sparse-checkout" <<'P'
-/九下化学/成品/
-/九下化学/选题/全册分配.json
-/九下化学/lessons.json
-/九下化学/src/*/*/data.json
-/电磁感应·实验课堂 2.1/电磁感应 2.1.html
-/电磁感应·实验课堂 2.1/效果图/
-/八上物理/**/*.html
-/七上数学/**/*.html
-/五上科学/**/*.html
-P
 retry git -C "$SRC" fetch -q --depth 1 origin HEAD || fail "课件更新失败"
-# 逐个下载，断线后只补没下完的那个
-WANT='九下化学/(成品/|lessons\.json$|选题/全册分配\.json$|src/[^/]+/[^/]+/data\.json$)|电磁感应·实验课堂 2\.1/(电磁感应 2\.1\.html$|效果图/)|(八上物理|七上数学|五上科学)/.*\.html$'
-total=0 n=0; list=$(git -C "$SRC" -c core.quotepath=false ls-tree -r FETCH_HEAD | sed 's/^[0-9]* blob //' | grep -aP "^[0-9a-f]+\t(?:$WANT)" || true)
-total=$(grep -c . <<<"$list"); [ "$total" -gt 50 ] || fail "课件清单不完整，只有 $total 个文件"
+# 逐个下载，断线后只补没下完的那个。要哪些文件由 scripts/sources.mjs 决定
+list=$(git -C "$SRC" -c core.quotepath=false ls-tree -r FETCH_HEAD | sed 's/^[0-9]* blob //' | node --input-type=module -e "
+import { wanted } from '$NEW/scripts/sources.mjs'; import { readFileSync } from 'node:fs'
+for (const l of readFileSync(0, 'utf8').split('\n')) if (l && wanted(l.slice(l.indexOf('\t') + 1))) console.log(l)")
+n=0
+total=$(grep -c . <<<"$list"); [ "$total" -gt 1 ] || fail "课件清单是空的"
+mkdir -p "$SRC/.git/info"; cut -f2- <<<"$list" | sed 's|^|/|' > "$SRC/.git/info/sparse-checkout"
+git -C "$SRC" config core.sparseCheckout true; git -C "$SRC" config core.sparseCheckoutCone false
 while IFS=$'\t' read -r sha path; do
   n=$((n+1)); printf '  %d/%d %s\n' "$n" "$total" "${path##*/}"
   retry git -C "$SRC" cat-file blob "$sha" </dev/null >/dev/null || fail "网络一直不通，稍后重新运行同一条命令会接着下载"
@@ -66,7 +56,6 @@ say "4/6 安装依赖并处理课件"
 cd "$NEW"
 retry nice -n 19 npm ci --no-audit --no-fund --registry="${NPM_REGISTRY:-https://registry.npmmirror.com}" || fail "依赖安装失败"
 nice -n 19 node scripts/import.mjs "$SRC"
-git checkout -q -- content/catalog.json
 
 say "5/6 构建并自检"
 NODE_OPTIONS=--max-old-space-size=900 NEXT_TELEMETRY_DISABLED=1 nice -n 19 npx next build | tail -4

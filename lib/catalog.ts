@@ -9,7 +9,8 @@ export type Courseware = {
 }
 
 export const siteName = settings.siteName
-export const coursewares: Courseware[] = catalog.map(c => ({ ...c, free: settings.free.includes(c.slug) }))
+/** 只显示 settings.json 里 show 列出的课件，空列表表示全部 */
+export const coursewares: Courseware[] = catalog.filter(c => !settings.show.length || settings.show.includes(c.slug)).map(c => ({ ...c, free: settings.free.includes(c.slug) }))
 export const find = (slug: string) => coursewares.find(c => c.slug === slug)
 export const cover = (slug: string) => `/media/${slug}/cover.webp`
 /** 左侧栏的一组，例如「初中化学」 */
