@@ -16,8 +16,8 @@ export GIT_CONFIG_COUNT=3 GIT_CONFIG_KEY_0=http.version GIT_CONFIG_VALUE_0=HTTP/
 
 say "1/6 检查服务器"
 for c in git node npm pm2 curl; do command -v $c >/dev/null || fail "缺少 $c"; done
-node -e 'process.exit(+process.versions.node.split(".")[0]>=20?0:1)' || fail "Node.js 版本太低：$(node -v)"
-mkdir -p "$BASE/releases"; pm2 ping >/dev/null
+node -e 'process.exit(+process.versions.node.split(".")[0]>22||(+process.versions.node.split(".")[0]===22&&+process.versions.node.split(".")[1]>=13)?0:1)' || fail "Node.js 版本太低：$(node -v)"
+mkdir -p "$BASE/releases" "$BASE/data"; chmod 700 "$BASE/data"; pm2 ping >/dev/null
 exec 9>"$BASE/.lock"; flock -n 9 || fail "已有一个安装正在进行"
 mem=$(awk '/MemAvailable/{print int($2/1024)}' /proc/meminfo); disk=$(df -Pm "$BASE" | awk 'NR==2{print $4}')
 echo "可用内存 ${mem} MB，可用磁盘 ${disk} MB"
@@ -66,7 +66,7 @@ OLD=$(readlink -f "$BASE/current" 2>/dev/null || true)
 start() {
   ln -sfn "$1" "$BASE/current"
   pm2 delete "$NAME" >/dev/null 2>&1 || true
-  (cd "$1" && NODE_ENV=production pm2 start node_modules/next/dist/bin/next --name "$NAME" --max-memory-restart 600M --time -- start -H 127.0.0.1 -p "$PORT" >/dev/null)
+  (cd "$1" && NODE_ENV=production DATA_DIR="$BASE/data" pm2 start node_modules/next/dist/bin/next --name "$NAME" --max-memory-restart 600M --time --node-args="--env-file-if-exists=$BASE/env --disable-warning=ExperimentalWarning" -- start -H 127.0.0.1 -p "$PORT" >/dev/null)
   for i in $(seq 30); do sleep 1; curl -fs -o /dev/null "http://127.0.0.1:$PORT/help" && return 0; done
   return 1
 }
@@ -81,4 +81,5 @@ pm2 save >/dev/null
 ls -1d "$BASE"/releases/*/ | sort | head -n -2 | while read -r d; do [ "$(readlink -f "$d")" = "$(readlink -f "$BASE/current")" ] || rm -rf -- "${d:?}"; done
 trap - ERR
 pm2 ls; free -m | head -2
-echo; echo "【安装完成】新网站已在服务器内部运行（端口 $PORT），还没有接域名。"
+echo; echo "【安装完成】网站已在运行（端口 $PORT）。用户和订单数据在 $BASE/data，更新网站不会动它。"
+[ -f "$BASE/env" ] || echo "还没有填写付款和邮箱配置，运行：bash $BASE/current/deploy/config.sh"

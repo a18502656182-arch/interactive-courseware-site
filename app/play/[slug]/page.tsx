@@ -3,6 +3,7 @@ import { notFound, redirect } from 'next/navigation'
 import { Player } from '@/components/Player'
 import { canOpen } from '@/lib/access'
 import { find } from '@/lib/catalog'
+import { currentUser } from '@/lib/session'
 
 type Props = { params: Promise<{ slug: string }> }
 export const dynamic = 'force-dynamic'
@@ -15,5 +16,7 @@ export default async function Page({ params }: Props) {
   const c = find((await params).slug)
   if (!c) notFound()
   if (!await canOpen(c.slug)) redirect(`/k/${c.slug}`)
-  return <Player slug={c.slug} title={c.title} />
+  // 付费课件带上用户编号，截图或录屏外传时能查到来源
+  const u = c.free ? null : await currentUser()
+  return <Player slug={c.slug} title={c.title} mark={u ? `编号 ${u.id}` : undefined} />
 }

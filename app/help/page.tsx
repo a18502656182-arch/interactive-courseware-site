@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Header } from '@/components/Header'
+import settings from '@/content/settings.json'
 import { DeviceCheck } from '@/components/DeviceCheck'
 
 export const metadata: Metadata = { title: '使用帮助' }
@@ -18,6 +19,7 @@ export default function Help() {
         <p>这种方式需要教室能上网。</p></section>
       <section><h2>画面卡顿怎么办</h2>
         <ol><li>关掉其他网页和正在播放的视频。</li><li>确认浏览器设置里已经打开「使用硬件加速」。</li><li>接了高分辨率大屏时，把屏幕分辨率调到 1920 × 1080。</li></ol></section>
+      {settings.contact && <section><h2>联系我们</h2><p>{settings.contact}</p></section>}
     </main>
   </>
 }

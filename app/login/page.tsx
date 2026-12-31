@@ -1,5 +1,14 @@
 import type { Metadata } from 'next'
-import { Soon } from '@/components/Soon'
+import { redirect } from 'next/navigation'
+import { LoginForm } from '@/components/Forms'
+import { Header } from '@/components/Header'
+import { canMail } from '@/lib/mail'
+import { currentUser, safeNext } from '@/lib/session'
 
 export const metadata: Metadata = { title: '登录 / 注册', robots: { index: false } }
-export default function Page() { return <Soon title="登录 / 注册" text="登录功能还在制作。免费课件不用登录就能打开。" /> }
+
+export default async function Page({ searchParams }: { searchParams: Promise<{ next?: string }> }) {
+  const next = safeNext((await searchParams).next)
+  if (await currentUser()) redirect(next)
+  return <><Header /><main className="wrap"><LoginForm next={next} mail={canMail()} /></main></>
+}
