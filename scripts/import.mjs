@@ -42,7 +42,8 @@ for (const l of json(join(chem, 'lessons.json'))) {
   const unit = UNITS[head[0]]
   catalog.push({
     slug, title: l.title, subject: 'chem-9b', section: unit || '工业专题', lesson: unit ? head.slice(1).join(' ') : '专题',
-    summary: topics[l.code].范围, scenes: l.scenes.map((name, i) => ({ name, question: data.find(d => d.name === name)?.q || '' }))
+    summary: topics[l.code].范围.split(/\s*(?:补充|共用)互动/)[0], // 后半段是制作备注
+    scenes: l.scenes.map((name, i) => ({ name, question: data.find(d => d.name === name)?.q || '' }))
   })
 }
 
