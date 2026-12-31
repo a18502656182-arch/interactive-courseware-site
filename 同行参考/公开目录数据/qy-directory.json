@@ -1,0 +1,5744 @@
+{
+  "高中物理": {
+    "url": "https://qingyelab.com/courseware/senior-physics",
+    "total": "22",
+    "free": "5",
+    "cards": [
+      [
+        "https://qingyelab.com/courseware/senior-physics/uniform-linear-motion",
+        [
+          "免费",
+          "高中物理 · 第1章",
+          "匀速直线运动",
+          "调节小车初始位置与速度，通过光电门、实时数据和 x–t / v–t 图像探究匀速直线运动规律。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/boat-crossing",
+        [
+          "免费",
+          "高中物理 · 第1章",
+          "小船过河",
+          "改变船速、水流速度与船头方向，通过速度矢量、运动轨迹和到达位置探究运动的合成与分解。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/hookes-law",
+        [
+          "免费",
+          "高中物理 · 第2章",
+          "胡克定律",
+          "拖动或通过手势拉伸弹簧，实时观察形变量、弹力、弹性限度与 F–x 图像，验证弹性限度内 F = kx。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/phy-charged-particle-paper-3d",
+        [
+          "免费",
+          "高考真题",
+          "带电粒子的偏转",
+          "从高中物理原创模拟卷第 15 题进入三维实验。调节带电粒子的初速度，比较半圆返回、临界相切和从右侧穿出三种轨迹，观察洛伦兹力的方向，计算偏转角和在磁场中的运动时间。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/circuit-lab",
+        [
+          "免费 · 口令解锁",
+          "高中物理",
+          "电路沙盒",
+          "自由搭建串并联电路，连接电流表、电压表与滑动变阻器，观察电流、灯泡亮度和电路故障。",
+          "进入沙盒",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/ticker-timer-cart",
+        [
+          "未解锁",
+          "高中物理 · 第1章",
+          "打点计时器与小车运动",
+          "观察打点计时器记录的小车运动，通过纸带计数点、实时数据和 v–t 图像探究小车速度随时间变化的规律。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/ticker-timer-structure",
+        [
+          "未解锁",
+          "高中物理 · 第1章",
+          "打点计时器的结构与工作原理",
+          "观察电磁打点计时器的部件与安装关系，连续拆解和装配仪器，调节拉纸速度并通过 50 Hz 打点演示理解计时原理。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/momentum-conservation",
+        [
+          "未解锁",
+          "高中物理 · 第2章",
+          "碰撞与动量守恒",
+          "通过气垫导轨、手推车碰撞、斜槽滚球和可动凹槽四个三维实验，调节条件并观察碰撞前后的水平动量。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/pendulum-peg",
+        [
+          "未解锁",
+          "高中物理 · 第2章",
+          "竖直圆周运动",
+          "切换固定悬点、最低点断绳、碰钉换圆心和绕两枚细钉四种三维实验，观察小球的轨迹、受力和关键时刻。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/lenz-law",
+        [
+          "未解锁",
+          "高中物理 · 第3章",
+          "楞次定律",
+          "通过磁铁与线圈、双线圈、闭合与开口环、铜管慢落四个实验，观察磁通变化、感应电流方向与磁阻尼。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/electromagnetic-damping",
+        [
+          "未解锁",
+          "高中物理 · 第3章",
+          "电磁阻尼",
+          "通过线框穿磁场、金属棒与圆环、扇形线圈制动和电磁缓速器四个三维实验，观察感应电流、磁场力与运动变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/electric-field-acceleration-deflection",
+        [
+          "未解锁",
+          "高中物理 · 第4章",
+          "电场中的加速与偏转",
+          "通过直线加减速、电场偏转、加速与偏转及示波管四种模式，调节电压与装置参数，观察带电粒子的运动和落屏轨迹。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/charged-particle-magnetic-field",
+        [
+          "未解锁",
+          "高中物理 · 第5章",
+          "带电粒子在磁场中的运动",
+          "通过圆周运动、受力与方向、有界磁场和螺旋运动四个场景，调节粒子、速度与磁感应强度，探究洛伦兹力和运动轨迹。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/velocity-selector",
+        [
+          "未解锁",
+          "高中物理 · 第5章",
+          "速度选择器",
+          "改变正交电场、磁场和入射速度，对比电场力与洛伦兹力，探究带电粒子直线通过的条件。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/mass-spectrometer",
+        [
+          "未解锁",
+          "高中物理 · 第5章",
+          "质谱仪",
+          "观察粒子加速、速度筛选和磁场偏转，比较不同质量与电荷粒子的轨迹及质谱。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/cyclotron",
+        [
+          "未解锁",
+          "高中物理 · 第5章",
+          "回旋加速器",
+          "调节磁场与交变电场，观察带电粒子在D形盒中的回旋加速、轨迹半径和出射能量。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/electromagnetic-wave",
+        [
+          "未解锁",
+          "高中物理 · 第6章",
+          "电磁波的空间正交传播",
+          "观察电场、磁场与传播方向的空间关系，探索波的传播、频率、波长、偏振和应用。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/phone-physics",
+        [
+          "未解锁",
+          "高中物理 · 第6章",
+          "手机里的物理",
+          "旋转、拆解手机教学模型，探索摄像头、主板、电容、电池、无线充电线圈等部件，通过原理动画理解光学、电磁感应、电路和能量转换。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/photoelectric-effect",
+        [
+          "未解锁",
+          "高中物理 · 第6章",
+          "光电效应",
+          "通过双金属板光电转换、光纤光谱仪、光电子分析装置和精密条纹相机四个三维实验，观察光路、光电子轨迹和装置读数。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/eddy-current-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "涡流制动与磁场标定",
+          "从 2025 年广东高考物理试题进入三维实验，用磁场标定台观察电流与磁感应强度的关系，再比较涡流制动中有无磁场时的转速变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/hall-displacement-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "霍尔元件测微小位移",
+          "从 2026 年湖南高考物理试题进入三维实验，移动霍尔元件并读取霍尔电压，通过标定曲线反查位置和微小位移。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-physics/double-slit-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "双缝干涉测量光的波长",
+          "从 2026 年山东高考物理第 14 题进入三维实验，开关双缝观察明暗条纹，读出传播距离和亮纹间距，计算激光的波长。",
+          "打开互动网页",
+          "→"
+        ]
+      ]
+    ]
+  },
+  "初中物理": {
+    "url": "https://qingyelab.com/courseware/junior-physics",
+    "total": "16",
+    "free": "4",
+    "cards": [
+      [
+        "https://qingyelab.com/courseware/junior-physics/buoyancy-conditions",
+        [
+          "免费",
+          "初中物理 · 第10章",
+          "探究物体的浮沉条件",
+          "调节潜水艇压载水量，比较浮力、重力和平均密度，观察上浮、漂浮、悬浮与下沉。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/internal-combustion-engine",
+        [
+          "免费",
+          "初中物理 · 第14章",
+          "内燃机的结构与工作原理",
+          "观察汽油机与柴油机的结构，逐步演示吸气、压缩、做功、排气四冲程及能量转化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/walking-tractor",
+        [
+          "免费",
+          "初中物理 · 第14章",
+          "手扶拖拉机：结构与物理实验",
+          "观察三维手扶拖拉机的整机拆装、柴油机工作原理和动力传递，探究做功、内能与能量转化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/circuit-lab",
+        [
+          "免费 · 口令解锁",
+          "初中物理",
+          "电路沙盒",
+          "自由搭建串并联电路，连接电流表、电压表与滑动变阻器，观察电流、灯泡亮度和电路故障。",
+          "进入沙盒",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/sound-production-propagation",
+        [
+          "未解锁",
+          "初中物理 · 第2章",
+          "声音的产生、传播与特性",
+          "通过音叉振动、真空罩和声源对比，探究声音的产生、传播以及音调、响度和音色。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/mechanical-wave",
+        [
+          "未解锁",
+          "初中物理 · 第2章",
+          "机械波的形成与传播",
+          "通过横波、纵波与声波的逐步演示，观察波源振动、介质质点运动和波的传播，比较振动方向与传播方向。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/melting-solidification",
+        [
+          "未解锁",
+          "初中物理 · 第3章",
+          "熔化与凝固",
+          "比较海波与石蜡的熔化过程，结合温度曲线观察晶体熔化、凝固时的温度和物态变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/water-boiling",
+        [
+          "未解锁",
+          "初中物理 · 第3章",
+          "水的沸腾",
+          "观察水从升温到沸腾的气泡与温度变化，比较持续加热和停止加热后的实验现象。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/light-reflection-refraction",
+        [
+          "未解锁",
+          "初中物理 · 第4章",
+          "光的反射与折射",
+          "调节入射角和介质组合，观察反射、折射、光路可逆与全反射现象。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/plane-mirror-imaging",
+        [
+          "未解锁",
+          "初中物理 · 第4章",
+          "平面镜成像",
+          "用替代蜡烛确定像的位置，探究物像等距、等大和虚像不能用光屏承接的特点。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/convex-lens-vision",
+        [
+          "未解锁",
+          "初中物理 · 第5章",
+          "凸透镜成像与视力矫正",
+          "移动光具座上的物体，比较凸透镜成像的大小、正倒与虚实，并通过光路观察近视、远视及其矫正方法。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/resistance-motion",
+        [
+          "未解锁",
+          "初中物理 · 第8章",
+          "阻力与运动",
+          "让小车从同一高度滑下，比较不同水平面上的运动，探究阻力对运动的影响和牛顿第一定律。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/lever-balance",
+        [
+          "未解锁",
+          "初中物理 · 第12章",
+          "杠杆力臂与动态平衡",
+          "调整施力点与力的方向，观察垂直力臂和力矩变化，探究杠杆的平衡条件。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/pulley-efficiency",
+        [
+          "未解锁",
+          "初中物理 · 第12章",
+          "滑轮组与机械效率",
+          "比较不同绕绳方式，测量拉力与绳端移动距离，分析有用功、额外功和机械效率。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/specific-heat-capacity",
+        [
+          "未解锁",
+          "初中物理 · 第13章",
+          "吸热比较与比热容",
+          "比较水与食用油在相同加热条件下的温度变化，探究质量、吸热和比热容的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-physics/motor-generator",
+        [
+          "未解锁",
+          "初中物理 · 第20章",
+          "电动机与发电机",
+          "对比简化直流电动机与交流发电机，探究通电线圈受力转动、电磁感应及能量转化。",
+          "打开互动网页",
+          "→"
+        ]
+      ]
+    ]
+  },
+  "工业科普": {
+    "url": "https://qingyelab.com/courseware/industrial-science",
+    "total": "53",
+    "free": "1",
+    "cards": [
+      [
+        "https://qingyelab.com/courseware/industrial-science/natural-gas-lng-v2",
+        [
+          "免费",
+          "石油与天然气 · 第2章",
+          "天然气液化：从工厂到家",
+          "沿天然气液化与城市保供链路追踪 −162 ℃ 低温储罐、槽车装卸、气化调压站、中压管网与入户立管，直至厨房灶具蓝色火焰点燃全过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/coal-based-ammonia",
+        [
+          "未解锁",
+          "煤化工 · 第1章",
+          "煤基合成氨",
+          "从煤到氨的三维工业科普：空分、气化、变换、低温甲醇洗、甲烷化，以及配氮压缩、合成和冷凝循环。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/coal-gasification",
+        [
+          "未解锁",
+          "煤化工 · 第1章",
+          "煤气化",
+          "通过三维装置与逐步交互，观察煤气化的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/coking-plant",
+        [
+          "未解锁",
+          "煤化工 · 第1章",
+          "焦化厂",
+          "通过三维装置与逐步交互，观察焦化厂的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/coal-to-methanol",
+        [
+          "未解锁",
+          "煤化工 · 第1章",
+          "煤制甲醇",
+          "通过三维装置与逐步交互，观察煤制甲醇的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/methanol-to-olefins",
+        [
+          "未解锁",
+          "煤化工 · 第1章",
+          "甲醇制烯烃",
+          "通过三维装置与逐步交互，观察甲醇制烯烃的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/coal-to-ethylene-glycol",
+        [
+          "未解锁",
+          "煤化工 · 第1章",
+          "煤制乙二醇",
+          "通过三维装置与逐步交互，观察煤制乙二醇的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/rectisol-methanol-wash",
+        [
+          "未解锁",
+          "煤化工 · 第1章",
+          "低温甲醇洗",
+          "通过三维装置与逐步交互，观察低温甲醇洗的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/petroleum-refining",
+        [
+          "未解锁",
+          "石油与天然气 · 第2章",
+          "石油炼制",
+          "从原油预处理、常减压蒸馏到催化裂化，观察三维炼油厂的设备、分馏过程与运行条件。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/fcc-catalytic-cracking",
+        [
+          "未解锁",
+          "石油与天然气 · 第2章",
+          "催化裂化",
+          "通过三维装置与逐步交互，观察催化裂化的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/hydrocracking",
+        [
+          "未解锁",
+          "石油与天然气 · 第2章",
+          "加氢裂化",
+          "通过三维装置与逐步交互，观察加氢裂化的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/ethylene-steam-cracking",
+        [
+          "未解锁",
+          "石油与天然气 · 第2章",
+          "乙烯蒸汽裂解",
+          "通过三维装置与逐步交互，观察乙烯蒸汽裂解的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/aromatics-px",
+        [
+          "未解锁",
+          "石油与天然气 · 第2章",
+          "芳烃 PX",
+          "通过三维装置与逐步交互，观察芳烃 PX的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/natural-gas-lng",
+        [
+          "未解锁",
+          "石油与天然气 · 第2章",
+          "天然气净化与液化",
+          "通过三维装置与逐步交互，观察天然气净化与液化的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/oil-extraction",
+        [
+          "未解锁",
+          "石油与天然气 · 第2章",
+          "石油开采",
+          "探索丛式井与联合站油气开采全流程：从抽油机举升、油气水三相分离、原油电脱水与稳定外输，到伴生气回收与采出水回注处理。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/ammonia-synthesis-process",
+        [
+          "未解锁",
+          "化肥工业 · 第3章",
+          "合成氨的生产流程",
+          "探索造气、净化、压缩、合成、冷凝分离与循环利用的三维工业流程，调节温度、压强和催化剂活性，观察化学平衡与生产条件的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/urea-synthesis",
+        [
+          "未解锁",
+          "化肥工业 · 第3章",
+          "尿素合成",
+          "观察液氨与二氧化碳经高压合成、汽提回收、蒸发浓缩和造粒包装制得尿素的过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/wet-phosphoric-acid",
+        [
+          "未解锁",
+          "化肥工业 · 第3章",
+          "湿法磷酸与复合肥",
+          "通过三维装置与逐步交互，观察湿法磷酸与复合肥的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/green-ammonia",
+        [
+          "未解锁",
+          "化肥工业 · 第3章",
+          "绿氨",
+          "探索风光绿电驱动的绿氢合成氨工厂：从风电光伏制氢、碱性/PEM 电解槽、空分制氮与高压合成塔，到液氨储运与安全联锁演示。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/ammonia-oxidation-nitric-acid",
+        [
+          "未解锁",
+          "酸碱盐工业 · 第4章",
+          "氨氧化法制硝酸",
+          "从液氨蒸发、铂网催化氧化到吸收与尾气处理，观察硝酸生产的物质转化、液面和工序控制。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/contact-process-sulfuric-acid",
+        [
+          "未解锁",
+          "酸碱盐工业 · 第4章",
+          "接触法制硫酸",
+          "沿焙烧、净化、催化氧化与浓硫酸吸收流程，探索硫酸生产的装置剖面、条件控制和尾气回收。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/spent-acid-regeneration",
+        [
+          "未解锁",
+          "酸碱盐工业 · 第4章",
+          "废酸再生制硫酸",
+          "通过三维装置与逐步交互，观察废酸再生制硫酸的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/chlor-alkali-membrane",
+        [
+          "未解锁",
+          "酸碱盐工业 · 第4章",
+          "离子膜法氯碱工业",
+          "从粗盐精制到离子膜电解，观察离子迁移、氯气和氢气生成以及烧碱浓缩的完整生产流程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/solvay-soda-process",
+        [
+          "未解锁",
+          "酸碱盐工业 · 第4章",
+          "索尔维制碱法（氨碱法）",
+          "沿石灰煅烧、盐水吸氨、碳化、过滤与煅烧流程探索纯碱生产，体验先氨后碳阀门挑战、氨循环与侯氏制碱法对比。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/hou-soda-process",
+        [
+          "未解锁",
+          "酸碱盐工业 · 第4章",
+          "侯氏制碱法（工业版）",
+          "探索三维制碱厂的吸氨、碳化、过滤、煅烧和母液循环，观察纯碱与氯化铵联产及氨泄漏应急演示。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/hou-soda-process-hs",
+        [
+          "未解锁",
+          "酸碱盐工业 · 第4章",
+          "侯氏制碱法（高中教学版）",
+          "通过三维装置与逐步交互，观察侯氏制碱法（高中教学版）的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/green-vitriol-pyrite-cinder",
+        [
+          "未解锁",
+          "酸碱盐工业 · 第4章",
+          "硫铁矿烧渣制备绿矾",
+          "探索烧渣酸浸、过滤、铁离子还原、调 pH 除铝和冷却结晶的三维工艺，调节生产条件，通过 KSCN 检验、产品判定和安全演示理解铁及其化合物。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/tio2-pfs-combined",
+        [
+          "未解锁",
+          "酸碱盐工业 · 第4章",
+          "钛白粉 · 聚合硫酸铁联合工厂",
+          "通过三维装置与逐步交互，观察钛白粉 · 聚合硫酸铁联合工厂的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/polypropylene",
+        [
+          "未解锁",
+          "高分子与有机化工 · 第5章",
+          "聚丙烯",
+          "通过三维装置与逐步交互，观察聚丙烯的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/formox-formaldehyde",
+        [
+          "未解锁",
+          "高分子与有机化工 · 第5章",
+          "铁钼法甲醛",
+          "观察铁钼催化剂过量空气氧化制甲醛工艺：从甲醇汽化配气、双列管式固定床反应器、废热锅炉与吸收塔，到尾气催化焚烧全流程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/seawater-magnesium",
+        [
+          "未解锁",
+          "海洋与盐湖化工 · 第6章",
+          "海水制镁",
+          "通过三维装置与逐步交互，观察海水制镁的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/seawater-salt-refining",
+        [
+          "未解锁",
+          "海洋与盐湖化工 · 第6章",
+          "海水晒盐与粗盐精制",
+          "通过三维装置与逐步交互，观察海水晒盐与粗盐精制的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/seawater-desalination",
+        [
+          "未解锁",
+          "海洋与盐湖化工 · 第6章",
+          "海水淡化",
+          "通过三维装置与逐步交互，观察海水淡化的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/salt-lake-lithium",
+        [
+          "未解锁",
+          "海洋与盐湖化工 · 第6章",
+          "盐湖提锂",
+          "探索高原盐湖卤水提锂工业流程：从盐田梯级蒸发晒卤、吸附法/膜法镁锂分离、纳滤反渗透浓缩，到沉锂碳化制取电池级碳酸锂。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/air-separation-industrial",
+        [
+          "未解锁",
+          "工业气体与氢能 · 第7章",
+          "大型空分装置",
+          "从空气压缩、分子筛净化到低温精馏，观察氧、氮、氩分离与主冷凝蒸发器的运行。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/hydrogen-production",
+        [
+          "未解锁",
+          "工业气体与氢能 · 第7章",
+          "制氢与加氢站",
+          "通过三维装置与逐步交互，观察制氢与加氢站的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/caes-energy-storage",
+        [
+          "未解锁",
+          "工业气体与氢能 · 第7章",
+          "压缩空气储能",
+          "走进西北戈壁人工硐室压缩空气储能电站：观察多级压缩蓄热、高压硐室储气、释能透平膨胀发电以及储气库超压联锁保护演示。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/aluminum-electrolysis",
+        [
+          "未解锁",
+          "冶金与材料 · 第8章",
+          "电解铝",
+          "通过三维装置与逐步交互，观察电解铝的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/zinc-copper-hydromet",
+        [
+          "未解锁",
+          "冶金与材料 · 第8章",
+          "湿法炼锌 · 铜冶炼",
+          "通过三维装置与逐步交互，观察湿法炼锌 · 铜冶炼的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/polysilicon-siemens",
+        [
+          "未解锁",
+          "冶金与材料 · 第8章",
+          "多晶硅（西门子法）",
+          "通过三维装置与逐步交互，观察多晶硅（西门子法）的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/cement-plant",
+        [
+          "未解锁",
+          "冶金与材料 · 第8章",
+          "新型干法水泥",
+          "通过三维装置与逐步交互，观察新型干法水泥的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/bof-steelmaking",
+        [
+          "未解锁",
+          "冶金与材料 · 第8章",
+          "转炉炼钢",
+          "探索顶底复吹氧气转炉炼钢全流程：从铁水预处理与废钢装料、超音速氧枪吹炼脱碳造渣、炉外精炼，到连铸拉坯与烟气净化回收。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/hydrogen-shaft-furnace",
+        [
+          "未解锁",
+          "冶金与材料 · 第8章",
+          "氢基竖炉直接还原铁",
+          "观察低碳富氢竖炉直接还原炼铁工艺：从球团矿布料、富氢还原气预热与逆流还原反应，到直接还原铁出料、炉顶煤气循环与碳减排对比。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/kraft-pulping",
+        [
+          "未解锁",
+          "冶金与材料 · 第8章",
+          "硫酸盐法制浆",
+          "探索现代硫酸盐法化学制浆与碱回收工厂：从木片蒸煮脱木素、洗涤筛选与漂白抄浆，到黑液蒸发燃烧与苛化白液闭环再生。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/industrial-water-treatment",
+        [
+          "未解锁",
+          "环保与资源循环 · 第9章",
+          "自来水厂净水",
+          "通过三维装置与逐步交互，观察自来水厂净水的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/plastic-pyrolysis",
+        [
+          "未解锁",
+          "环保与资源循环 · 第9章",
+          "废塑料热解",
+          "观察废塑料无氧热解化学循环工艺：从原料破碎挤出进料、回转热解炉裂解、多级冷凝分馏制热解油，到不凝气回燃供热与尾气净化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/co2-purification-plant",
+        [
+          "未解锁",
+          "环保与资源循环 · 第9章",
+          "食品级二氧化碳回收与深冷提纯",
+          "探索工业尾气二氧化碳捕集与食品级深冷提纯装置：再现粗脱硫、三级无油压缩、催化脱烃脱苯、分子筛干燥与深冷精馏液化全过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/counterflow-cooling-tower",
+        [
+          "未解锁",
+          "环保与资源循环 · 第9章",
+          "逆流式冷却塔与循环冷却水系统",
+          "深入机械通风逆流式冷却塔内部：观察配水喷淋、填料区气水逆向传热传质、蒸发潜热降温、湿球温度极限与工业循环冷却水稳质运行。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/chelated-iron-desulfurization",
+        [
+          "未解锁",
+          "环保与资源循环 · 第9章",
+          "双塔络合铁脱硫工艺",
+          "探索湿式氧化双塔络合铁脱硫装置：观察含硫化氢气体在吸收塔内氧化析硫、贫富液循环再生槽空气氧化复位，以及硫膏过滤分离流程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/sulfur-recovery-claus",
+        [
+          "未解锁",
+          "环保与资源循环 · 第9章",
+          "硫磺回收联合装置",
+          "观察克劳斯法硫磺回收联合装置全流程：从酸性气热反应炉燃烧、多级催化转化与冷凝捕集液硫、尾气加氢还原吸收，到硫磺成型装车外运。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/coal-fired-power-plant",
+        [
+          "未解锁",
+          "电力 · 第10章",
+          "燃煤电厂",
+          "通过三维装置与逐步交互，观察燃煤电厂的工序、设备与物料变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/thermal-power-plant",
+        [
+          "未解锁",
+          "电力 · 第10章",
+          "现代燃煤火电厂",
+          "探索1000 MW超超临界清洁燃煤火电厂：从封闭煤场混配磨煤、百米四角切圆螺旋燃烧、管屏过热与SCR脱硝、四缸汽机与城乡梯级电网，到湿冷双塔与湿法脱硫超低排放，支持多工况实时调控与特性曲线联动。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/industrial-science/coal-power-plant-v2",
+        [
+          "未解锁",
+          "电力 · 第10章",
+          "超超临界燃煤电厂（间冷塔版）",
+          "走进黄土台塬超超临界燃煤发电厂：完整展现输煤磨煤、锅炉燃烧、汽轮发电、间接空冷塔散热、SCR脱硝与湿法脱硫以及脱硫循环泵跳闸联锁演示。",
+          "打开互动网页",
+          "→"
+        ]
+      ]
+    ]
+  },
+  "初中数学": {
+    "url": "https://qingyelab.com/courseware/junior-math",
+    "total": "25",
+    "free": "9",
+    "cards": [
+      [
+        "https://qingyelab.com/courseware/junior-math/general-horse",
+        [
+          "免费",
+          "专题模型 · 几何专题",
+          "将军饮马",
+          "拖动饮马点、比较路线并观察试跑，用轴对称和两点之间线段最短寻找最短路径。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/perpendicular-bisector",
+        [
+          "免费",
+          "专题模型 · 几何专题",
+          "垂直平分线",
+          "自由移动点并记录到两端点等距的位置，探究垂直平分线的性质与判定，理解中点和两侧点的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/figure-rotation",
+        [
+          "免费",
+          "专题模型 · 几何专题",
+          "图形的旋转",
+          "通过双图拖动和正反向旋转，观察旋转中心、方向、角度及对应边角不变，完成旋转作图与长度判断。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/sas-congruence",
+        [
+          "免费",
+          "专题模型 · 几何专题",
+          "SAS 全等",
+          "锁定或改变两边之间的夹角，通过刚体叠合与对应关系，理解边角边全等判定及其适用条件。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/cut-and-extend",
+        [
+          "免费",
+          "专题模型 · 几何专题",
+          "截长补短",
+          "比较截长与补短两种辅助线构造，用全等和等腰三角形完成线段和差证明，追踪完整推理过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/boat-arch",
+        [
+          "免费",
+          "专题模型 · 函数专题",
+          "船过拱桥",
+          "调节水位并验证船能否通过拱桥，用二次函数计算最小净空，辨别安全、接触与碰撞。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/number-line-motion",
+        [
+          "免费",
+          "专题模型 · 代数专题",
+          "数轴双动点",
+          "拖动双动点并回放折返过程，结合分段位置与距离表达式，求出两点相距 2 的全部时刻。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/number-line-turnback",
+        [
+          "免费",
+          "专题模型 · 代数专题",
+          "数轴双动点：折返综合题",
+          "从非负项之和确定起点，依次求解单点倍距和双点折返问题，用分类讨论核对全部时刻与位置。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/number-line-abs-distance",
+        [
+          "免费",
+          "专题模型 · 代数专题",
+          "绝对值的几何意义：数轴上的距离与最小值",
+          "拖动数轴上的动点理解绝对值与距离，求解绝对值方程，探索两段距离之和的最小值并反求参数。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/positional-numeral-systems",
+        [
+          "未解锁",
+          "七年级上册 · 第二章",
+          "进位制的认识与探究",
+          "按人教版七上第二章综合与实践，通过书斋算珠、7 位二进制开关电路、60/12/7 多元进制计时盘与 ICME-14 八卦密码，直观探究位权展开与不同基数的逢基进位。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/athletics-track-design",
+        [
+          "未解锁",
+          "七年级上册 · 第六章",
+          "设计学校田径运动会比赛场地",
+          "按人教版七上第六章综合与实践，围绕 400 m 与 300 m 田径场直道圆弧建模、前伸数 2πd 计算、投掷扇区与沙坑布局安全检测，完成校园运动会场地统筹设计。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/beans-in-bottle",
+        [
+          "未解锁",
+          "七年级下册 · 第十二章",
+          "瓶子中有多少粒豆子",
+          "按人教版七下第十二章探究与发现，通过标记重捕、摇匀与未摇匀抽样对比、重复抽样均值收敛及池塘鱼群估测，体验用样本估计总体的统计思想。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/daylight-duration-patterns",
+        [
+          "未解锁",
+          "七年级下册 · 第十二章",
+          "白昼时长规律的探究",
+          "按人教版七下第十二章综合与实践，追踪北京二十四节气天安门升降旗时刻，对比北京、阿图什与揭阳的经纬度日照差异，验证正午对称、均时差与手机护眼触发原理。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/plate-center-of-gravity",
+        [
+          "未解锁",
+          "八年级上册 · 第十三章",
+          "确定匀质薄板的重心位置",
+          "按人教版八上第十三章综合与实践，通过悬挂法与中线交点验证三角形与平行四边形重心，用分割补全法求解 L 形与 Z 形异形板重心并探究背越式跳高质心过杆原理。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/polygon-tessellation",
+        [
+          "未解锁",
+          "八年级下册 · 第二十一章",
+          "用多边形镶嵌平面",
+          "按人教版八下第二十一章探究与发现，验证正三、四、六边形单种镶嵌与五种双正多边形组合，拖动任意三角形与凹凸四边形实现无缝密铺，体验埃舍尔剪拼面积守恒变形。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/music-and-math",
+        [
+          "未解锁",
+          "八年级下册 · 第二十三章",
+          "音乐与数学",
+          "按人教版八下第二十三章综合与实践，拨动古琴弦验证弦长与频率反比例关系，对比编钟三分损益五声律与朱载堉十二平均律，结合五线谱单值曲线直观认识函数概念。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/inverse-proportion-lever",
+        [
+          "未解锁",
+          "九年级上册 · 第二十七章",
+          "反比例函数与平衡探索",
+          "按人教版九上第二十七章 27.3，借助阿基米德杠杆平衡、十个等面积双曲矩形、玻意耳气体压强体积实验及镜片度数、做功与行程多场景，深入理解反比例函数 y = k/x。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/curves-of-constant-width",
+        [
+          "未解锁",
+          "九年级上册 · 第二十九章",
+          "等宽曲线",
+          "按人教版九上第二十九章探究与发现，对比圆轮、方轮与莱洛三、五、七边形等宽滚动高度，验证巴比尔周长定理与面积不等式，并延伸探究下水道井盖防坠与汪克尔转子发动机。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/real-life-optimization",
+        [
+          "未解锁",
+          "九年级上册 · 第三十章",
+          "生活中的优化问题",
+          "按人教版九上第三十章综合与实践，通过 10 站点快递货车二次函数载重峰值、米勒问题最大视角切圆定理，以及 12 罐单层齐错排与多层立体装箱表面积最小化，掌握多类优化建模。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/hand-in-hand",
+        [
+          "未解锁",
+          "专题模型 · 几何专题",
+          "手拉手模型",
+          "拖动或旋转共顶点的两个等边三角形，观察 AC 与 BD 的等长关系并演示旋转证明。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/lamp-shadow",
+        [
+          "未解锁",
+          "专题模型 · 几何专题",
+          "路灯下的影子",
+          "拖动人物并演示走远一米，用相似三角形探索人物距离、影长与影子顶点之间的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/ant-cylinder",
+        [
+          "未解锁",
+          "专题模型 · 几何专题",
+          "蚂蚁爬圆柱",
+          "连续展开圆柱侧面，比较两条路线的同速爬行，用勾股定理寻找侧面上的最短路径。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/bridge-location",
+        [
+          "未解锁",
+          "专题模型 · 几何专题",
+          "搭桥选址",
+          "拖动固定长度的桥，比较两岸路线，借助平移与两点之间线段最短寻找最优桥位，并验证行走过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/hu-bugui",
+        [
+          "未解锁",
+          "专题模型 · 应用专题",
+          "胡不归",
+          "拖动入路点，比较草地与步道上的分段用时，通过同时出发、暂停和回溯理解路程最短不一定用时最短。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-math/ladder-slide",
+        [
+          "未解锁",
+          "专题模型 · 几何专题",
+          "梯子滑动",
+          "拖动梯脚并比较两端位移，在等比例模型中观察固定梯长与勾股关系，解释顶端下降和底端外移为什么不相等。",
+          "打开互动网页",
+          "→"
+        ]
+      ]
+    ]
+  },
+  "初中地理": {
+    "url": "https://qingyelab.com/courseware/junior-geography",
+    "total": "35",
+    "free": "2",
+    "cards": [
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-earth-rotation",
+        [
+          "免费",
+          "七年级上册 · 第一章",
+          "地球自转与昼夜交替",
+          "观察地球自转方向与昼夜交替，理解地球运动产生的地理现象。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-earth-revolution",
+        [
+          "免费",
+          "七年级上册 · 第一章",
+          "地球公转与四季变化",
+          "观察地球公转与太阳照射的变化，认识四季变化及昼夜长短。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-latitude-longitude",
+        [
+          "未解锁",
+          "七年级上册 · 第一章",
+          "经纬网定位与方向判读",
+          "观察经纬线与半球划分，定位坐标并比较两点的相对方向。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-map-practice",
+        [
+          "未解锁",
+          "七年级上册 · 第二章",
+          "地图实操",
+          "在校园实景与符号地图之间切换，练习图例配对、方位判断和比例尺测距，为开放日规划导览路线。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-china-province-puzzle",
+        [
+          "未解锁",
+          "七年级上册 · 第二章",
+          "中国省级行政区拼图",
+          "辨认中国 34 个省级行政区的轮廓和位置，使用邻省接龙、错题返场和拼块合体练习读图。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-contour-landform-reading",
+        [
+          "未解锁",
+          "七年级上册 · 第二章",
+          "等高线地形图与山体部位判读",
+          "对照立体地形与等高线，识别山峰、山脊、山谷、鞍部和陡崖。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-contour-formation",
+        [
+          "未解锁",
+          "七年级上册 · 第二章",
+          "等高线的形成",
+          "通过海岛地形分层切片、海拔调节与平面地图，观察等高线的形成及地形表达。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-plate-tectonics",
+        [
+          "未解锁",
+          "七年级上册 · 第三章",
+          "板块运动与海陆变迁",
+          "辨认六大板块，比较张裂与碰撞并观察火山、地震的分布。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-volcanic-eruption",
+        [
+          "未解锁",
+          "七年级上册 · 第三章",
+          "火山喷发",
+          "观察火山剖面、喷发过程与形态对照，理解岩浆通道、喷发条件和火山地貌。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-world-terrain-map",
+        [
+          "未解锁",
+          "七年级上册 · 第三章",
+          "世界地形 · 立体探索",
+          "旋转三维地球、展开世界地图，探索大洲、高原、盆地、山脉、河流与湖泊，结合高程分档、地形剖面和可复位的教学动画理解世界地形。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-world-landforms",
+        [
+          "未解锁",
+          "七年级上册 · 第三章",
+          "世界的地形",
+          "对照地形景观与示意图，辨认陆地和海底的主要地形，学习海拔与相对高度。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-malacca-strait-shipping",
+        [
+          "未解锁",
+          "七年级上册 · 第三章",
+          "马六甲海峡与东南亚航线",
+          "辨认马六甲海峡连接的海域，连接东南亚港口，对比经马六甲和绕行巽他的航程与总用时。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-weather-forecaster",
+        [
+          "未解锁",
+          "七年级上册 · 第四章",
+          "天气预报员",
+          "比较三个校区的气象观测，读懂云雨演变和分区预报，并用现场天气核验写生安排。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-climate-graphs",
+        [
+          "未解锁",
+          "七年级上册 · 第四章",
+          "气温曲线与降水量柱状图判读",
+          "读取月均温和降水量，计算气温年较差并比较季节变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-terrain-rainfall",
+        [
+          "未解锁",
+          "七年级上册 · 第四章",
+          "地形对降水的影响",
+          "观察气流经过山地时的变化，比较迎风坡与背风坡的降水。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-world-climate",
+        [
+          "未解锁",
+          "七年级上册 · 第四章",
+          "世界气候",
+          "探索世界主要气候类型的分布，结合气温与降水图比较气候特征及其影响因素。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-latitude-temperature",
+        [
+          "未解锁",
+          "七年级上册 · 第四章",
+          "纬度位置对气温的影响",
+          "比较不同受光角度下的光照面积与单位面积能量，结合地球纬度和气温分布认识纬度的影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-cultural-diversity",
+        [
+          "未解锁",
+          "七年级上册 · 第五章",
+          "多样的文化",
+          "探索世界语言、宗教建筑、衣食住行及民居差异，理解地域文化与自然环境的联系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-china-terrain-steps",
+        [
+          "未解锁",
+          "八年级上册 · 第二章",
+          "中国地势三级阶梯",
+          "观察三级阶梯与地形剖面，追踪长江、黄河流向，比较地势对水能和航运的影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-china-monsoon",
+        [
+          "未解锁",
+          "八年级上册 · 第二章",
+          "中国冬夏季风与降水变化",
+          "观察冬夏季风方向、降水空间差异和雨带的季节移动。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-yellow-river",
+        [
+          "未解锁",
+          "八年级上册 · 第二章",
+          "黄河下游地上河",
+          "追踪泥沙输送与河床淤积，探究洪水风险及流域综合治理。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-river-flow",
+        [
+          "未解锁",
+          "八年级上册 · 第二章",
+          "河流流量、水位与流速",
+          "对照水位与断面、流速与流量、束水攻沙三组实验，理解流量与断面面积、平均流速的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-natural-hazards",
+        [
+          "未解锁",
+          "八年级上册 · 第二章",
+          "自然灾害与防灾减灾",
+          "点读中国主要自然灾害分布，观看山谷灾害演示与治理对照，再完成物资储备清单和校园疏散路线练习。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-river-hydrology",
+        [
+          "未解锁",
+          "八年级上册 · 第二章",
+          "河流水文特征",
+          "交互探索河流的水文特征，观察不同条件下河流的变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-china-terrain-map",
+        [
+          "未解锁",
+          "八年级上册 · 第二章",
+          "中国地形立体地图",
+          "旋转中国立体地形，观察山脉、高原、盆地和平原，探索地势三级阶梯与河流分布。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-north-south-differences",
+        [
+          "未解锁",
+          "八年级上册 · 第二章",
+          "南北地理差异",
+          "对比南北方的气候、植被、农业与生活差异，联系自然环境理解区域特色。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-river-supply-flood-season",
+        [
+          "未解锁",
+          "八年级上册 · 第二章",
+          "河流补给与汛期变化",
+          "比较降雨、积雪和冰雪融水补给，结合年流量曲线理解河流汛期的形成与差异。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-china-regions-qinling-huaihe",
+        [
+          "未解锁",
+          "八年级上册 · 第二章",
+          "四大地理区域与秦岭—淮河",
+          "识别中国四大地理区域，探究秦岭—淮河一线的地理意义及区域自然环境差异。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-yangtze-flood-lake-regulation",
+        [
+          "未解锁",
+          "八年级上册 · 第二章",
+          "长江洪涝与湖泊调蓄",
+          "观察长江洪水传播与湖泊调蓄，比较湖泊容量和治理措施对下游洪峰的影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-soil-erosion",
+        [
+          "未解锁",
+          "八年级上册 · 第三章",
+          "水土流失与保持",
+          "控制降雨条件，对比植被、坡度和治理措施对径流与泥沙的影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-interbasin-water-transfer",
+        [
+          "未解锁",
+          "八年级上册 · 第三章",
+          "南水北调与水资源调配",
+          "观察南水北调线路与水资源分布，理解跨流域调水的作用。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-reservoir-hub",
+        [
+          "未解锁",
+          "八年级上册 · 第三章",
+          "水库工作原理",
+          "调节入库流量、泄洪、发电与灌溉，观察库水位及综合水利枢纽的运行。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-agriculture-local-conditions",
+        [
+          "未解锁",
+          "八年级上册 · 第三章",
+          "因地制宜发展农业",
+          "比较农业分布与不同地块的自然、社会条件，选择适宜的农业方向并观察科技改善的作用。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-turpan-karez",
+        [
+          "未解锁",
+          "八年级上册 · 第三章",
+          "吐鲁番坎儿井",
+          "观察吐鲁番坎儿井的修建条件、工程构造和自流引水过程，对比明渠与暗渠，理解干旱地区利用地下水与减少蒸发的方法。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-geography/junior-tarim-oases-towns",
+        [
+          "未解锁",
+          "八年级上册 · 第三章",
+          "塔里木盆地的绿洲与城镇",
+          "拖动地形剖面和来水进度，比较绿洲、道路与城镇的空间分布，再为新城镇选址。",
+          "打开互动网页",
+          "→"
+        ]
+      ]
+    ]
+  },
+  "初中化学": {
+    "url": "https://qingyelab.com/courseware/junior-chemistry",
+    "total": "63",
+    "free": "6",
+    "cards": [
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/oxygen-preparation",
+        [
+          "免费",
+          "九年级上册 · 第二单元",
+          "氧气制取",
+          "通过五步互动装置，学习高锰酸钾制氧、排水集气与防倒吸操作。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/water-composition",
+        [
+          "免费",
+          "九年级上册 · 第四单元",
+          "水的电解",
+          "同步观察水电解的宏观实验与微观变化，对比氢气、氧气的体积曲线，并在断电后分别检验两种气体。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/filter-water-purifier",
+        [
+          "免费",
+          "九年级上册 · 第四单元",
+          "自制简易净水器",
+          "调整花岗岩、石英砂、活性炭和净水棉的排列，观察过滤过程与水质变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/atom-recombination",
+        [
+          "免费",
+          "九年级上册 · 第五单元",
+          "化学反应中原子的重新组合",
+          "以氢气燃烧生成水为例，观察反应前后原子的种类、数目与重新组合过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/sodium-chloride-solution",
+        [
+          "免费",
+          "九年级下册 · 第二单元",
+          "一定溶质质量分数的氯化钠溶液的配制（教材同步版）",
+          "按人教版实验步骤完成 50 g 6% 氯化钠溶液的计算、天平称量、量筒量取与平俯仰视读数对照、玻璃棒搅拌溶解及浓溶液稀释。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/alpha-scattering",
+        [
+          "免费",
+          "实验与拓展 · 科学拓展",
+          "α 粒子散射实验",
+          "认识粒子源、准直器、金箔与荧光屏，观察直穿、偏转和返回现象，调节入射位置理解原子核与核外空间。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/lab-basics-candle",
+        [
+          "未解锁",
+          "九年级上册 · 第一单元",
+          "化学基本实验操作与蜡烛燃烧探究（教材同步版）",
+          "按人教版第一单元四站流程演示固体粉末与液体倾倒滴加、酒精灯三层焰温与加热操作、蜡烛火焰分区及熄灭后点燃白烟复燃。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/air-composition",
+        [
+          "未解锁",
+          "九年级上册 · 第二单元",
+          "空气中氧气含量的测定",
+          "用红磷在密闭容器中燃烧消耗氧气，通过进水体积测定氧气约占空气体积的五分之一。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/oxygen-upward-air",
+        [
+          "未解锁",
+          "九年级上册 · 第二单元",
+          "向上排空气法制取氧气",
+          "观察过氧化氢制氧、向上排空气收集、瓶口验满与瓶内检验，结合微观动画理解气体流动和扩散。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/hydrogen-peroxide-decomposition",
+        [
+          "未解锁",
+          "九年级上册 · 第二单元",
+          "过氧化氢分解",
+          "联动宏观催化分解与三维分子重组，观察二氧化锰催化和氧气生成。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/potassium-permanganate-oxygen",
+        [
+          "未解锁",
+          "九年级上册 · 第二单元",
+          "高锰酸钾制取氧气（教材校准版）",
+          "按教材流程观察高锰酸钾加热制氧、排水集气、检验氧气与停止实验的操作顺序。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/hydrogen-peroxide-oxygen-textbook",
+        [
+          "未解锁",
+          "九年级上册 · 第二单元",
+          "过氧化氢制取氧气（教材校准版）",
+          "通过分步操作与微观动画观察气密性检查、加入药品、排水集气和带火星木条复燃。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/air-composition-textbook",
+        [
+          "未解锁",
+          "九年级上册 · 第二单元",
+          "测定空气中氧气含量（教材同步版）",
+          "结合人教版红磷燃烧测空气中氧气含量装置与微观放大透镜，演示氧分子被消耗生成五氧化二磷白烟，以及冷却后烧杯中水倒吸约五分之一的现象。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/oxygen-properties",
+        [
+          "未解锁",
+          "九年级上册 · 第二单元",
+          "氧气的性质（教材同步版）",
+          "按人教版四站实验观察带火星木条复燃检验、木炭与硫在空气和纯氧中的燃烧对比，以及细铁丝在纯氧中剧烈燃烧火星四射与瓶底铺水护瓶。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/oxygen-preparation-textbook",
+        [
+          "未解锁",
+          "九年级上册 · 第二单元",
+          "氧气的实验室制取与催化探究（教材同步版）",
+          "按人教版四站实验完整演示气密性检查与装药、高锰酸钾加热制氧排水收集与先移导管后熄灯、二氧化锰催化分解过氧化氢与催化剂验证。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/oxygen-generator-diy",
+        [
+          "未解锁",
+          "九年级上册 · 第二单元",
+          "设计与制作简易供氧器（教材同步版）",
+          "按人教版跨学科实践四站演示简易供氧器的需求分析、反应仓与加湿过滤仓双仓组装、过碳酸钠与二氧化锰产氧速率调控及供氧检验。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/molecules-atoms-ions",
+        [
+          "未解锁",
+          "九年级上册 · 第三单元",
+          "分子、原子和离子",
+          "在水、铜和氯化钠三种物质之间切换，观察分子、原子与离子的微观结构和运动特征。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/particle-motion-diffusion",
+        [
+          "未解锁",
+          "九年级上册 · 第三单元",
+          "粒子的运动与扩散",
+          "调节水温并观察粒子的无规则运动、间隔变化与扩散快慢。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/molecular-motion",
+        [
+          "未解锁",
+          "九年级上册 · 第三单元",
+          "分子的运动",
+          "对比钟罩内外酚酞溶液的显色现象，结合氨分子无规则运动示意，理解分子在不断运动。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/atom-structure-elements",
+        [
+          "未解锁",
+          "九年级上册 · 第三单元",
+          "原子结构与元素",
+          "切换前 20 号元素，通过三维原子模型和电子尾光观察质子、中子及核外电子排布，理解质子数决定元素种类。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/ion-formation",
+        [
+          "未解锁",
+          "九年级上册 · 第三单元",
+          "离子的形成",
+          "用电子得失和结构变化演示阴、阳离子的形成过程，建立原子结构与离子电荷的联系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/periodic-table",
+        [
+          "未解锁",
+          "九年级上册 · 第三单元",
+          "元素周期表",
+          "通过周期、族和元素卡片探索元素周期表，理解原子序数与元素信息的组织规律。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/atomic-model-evolution",
+        [
+          "未解锁",
+          "九年级上册 · 第三单元",
+          "原子结构模型的演变",
+          "切换道尔顿、汤姆生、卢瑟福、玻尔与电子云五种模型，旋转观察原子结构，结合实验证据理解模型的发展与局限。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/ink-diffusion",
+        [
+          "未解锁",
+          "九年级上册 · 第三单元",
+          "品红在冷水与热水中的扩散（教材同步版）",
+          "对照等量品红滴入冷水与热水双烧杯的宏观扩散过程，结合微观分子放大视角演示温度越高、分子无规则热运动速率越快的规律。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/molecular-motion-textbook",
+        [
+          "未解锁",
+          "九年级上册 · 第三单元",
+          "分子的运动（教材同步版）",
+          "对照大烧杯倒扣罩住浓氨水与酚酞溶液及杯外对照实验，叠加氨分子扩散到酚酞溶液中引起溶液变红的微观粒子运动景象。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/water-electrolysis-gesture",
+        [
+          "未解锁",
+          "九年级上册 · 第四单元",
+          "水的电解 · 手势实验",
+          "通过摄像头手势拿起火柴、擦盒点燃并检验氢气和氧气，同步观察液面与气体体积；支持按钮和键盘操作。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/water-purification",
+        [
+          "未解锁",
+          "九年级上册 · 第四单元",
+          "水的净化（教材同步版）",
+          "按人教版四站流程连续观察明矾沉降、过滤“一贴二低三靠”、活性炭吸附脱色与蒸馏取水，配套实时曲线与课堂考题。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/water-electrolysis",
+        [
+          "未解锁",
+          "九年级上册 · 第四单元",
+          "水通电分解（玫瑰金宏微观版）",
+          "通过分层装置与三维分子观察水通电分解、氢氧体积比及反应前后原子守恒。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/valency-chemical-formula",
+        [
+          "未解锁",
+          "九年级上册 · 第四单元",
+          "化合价与化学式",
+          "可视化呈现常见元素化合价、化学式构成与正负化合价代数和为零的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/relative-molecular-mass",
+        [
+          "未解锁",
+          "九年级上册 · 第四单元",
+          "相对分子质量计算",
+          "拆解化学式中的元素、下标和原子个数，动态演示相对分子质量的求和过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/water-electrolysis-textbook",
+        [
+          "未解锁",
+          "九年级上册 · 第四单元",
+          "水的组成与电解水实验（教材同步版）",
+          "还原霍夫曼电解水装置与正负极 1:2 气体体积比及带火星木条、燃着木条检验过程，用微观原子重排透镜解释水分子分解为氢分子和氧分子的本质。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/mass-conservation",
+        [
+          "未解锁",
+          "九年级上册 · 第五单元",
+          "质量守恒定律",
+          "观察密闭装置中铜与氧气反应的加热、冷却和前后称量，追踪原子重组，理解质量守恒。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/chemical-equation-balancing",
+        [
+          "未解锁",
+          "九年级上册 · 第五单元",
+          "化学方程式配平",
+          "用反应前后原子计数与系数变化演示化学方程式配平，突出质量守恒。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/stoichiometric-calculation",
+        [
+          "未解锁",
+          "九年级上册 · 第五单元",
+          "化学计量计算",
+          "沿化学方程式的计量关系展示已知量、比例关系和目标量之间的计算路径。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/mass-conservation-textbook",
+        [
+          "未解锁",
+          "九年级上册 · 第五单元",
+          "质量守恒定律的实验探究（教材同步版）",
+          "按人教版四站天平实验对比铜粉加热密闭称量、铁钉与硫酸铜反应、敞口盐酸与碳酸钠产气失重及镁条燃烧增重，深入理解质量守恒与敞口误差。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/carbon-structures",
+        [
+          "未解锁",
+          "九年级上册 · 第六单元",
+          "碳的不同结构与性质",
+          "切换金刚石、石墨与 C₆₀ 三维模型，观察原子连接和石墨层间滑动，理解结构、性质与用途的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/co-co2-comparison",
+        [
+          "未解锁",
+          "九年级上册 · 第六单元",
+          "CO 与 CO₂ 的性质对比（教材同步版）",
+          "按人教版四站对照观察 CO 与 CO₂ 的物理性质、紫色石蕊纸花酸碱对照、CO 蓝色火焰燃烧及 CO 还原氧化铜尾气处理。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/co2-preparation",
+        [
+          "未解锁",
+          "九年级上册 · 第六单元",
+          "二氧化碳的实验室制取与性质（教材同步版）",
+          "按人教版四站实验观察大理石与稀盐酸制取 CO₂ 及向上排空气收集、倾倒灭阶梯蜡烛、石蕊试液变红受热复原与石灰水变浑浊。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/carbon-dioxide-micro",
+        [
+          "未解锁",
+          "九年级上册 · 第六单元",
+          "二氧化碳的微观世界",
+          "通过倾倒灭烛、溶于水和纸花变红三个实验，联动宏观现象与分子运动，支持微观全屏观察与反应结构比较。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/co-cuo-reduction",
+        [
+          "未解锁",
+          "九年级上册 · 第六单元",
+          "一氧化碳还原氧化铜",
+          "通过可回拖的实验时间轴，观察氧化铜由黑变红、石灰水检验及通气、加热、冷却的操作顺序。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/gas-apparatus-assembly",
+        [
+          "未解锁",
+          "九年级上册 · 第六单元",
+          "制取气体装置的组装与评价（教材同步版）",
+          "自由拖曳锥形瓶、分液漏斗、长颈漏斗、注射器与排空气及排水集气装置，实时判定气密性与液封状态并给出发生收集方案优缺点评价。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/carbon-dioxide-pouring",
+        [
+          "未解锁",
+          "九年级上册 · 第六单元",
+          "倾倒二氧化碳（教材同步版）",
+          "动态演示向装有阶梯蜡烛的烧杯中倾倒二氧化碳气体，下层蜡烛先熄灭上层后熄灭，并以微观粒子透镜展现密度比空气大且不支持燃烧的性质。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/carbon-allotropes",
+        [
+          "未解锁",
+          "九年级上册 · 第六单元",
+          "碳单质的多样性与木炭还原氧化铜（教材同步版）",
+          "按人教版四站实验展示金刚石、石墨与 C₆₀ 晶体结构差异、活性炭吸附色素、碳充分与不充分燃烧，以及高温木炭还原氧化铜变红并使石灰水变浑浊。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/combustion-conditions",
+        [
+          "未解锁",
+          "九年级上册 · 第七单元",
+          "燃烧条件的探究",
+          "通过三组对照实验探究燃烧所需的可燃物、氧气和着火点三个条件。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/white-phosphorus-combustion",
+        [
+          "未解锁",
+          "九年级上册 · 第七单元",
+          "白磷燃烧条件探究",
+          "对比铜片上的白磷、红磷与水中白磷，结合通氧前后的实验视频探究燃烧的三个条件。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/fire-extinguishing",
+        [
+          "未解锁",
+          "九年级上册 · 第七单元",
+          "灭火的原理与方法（教材同步版）",
+          "通过三组蜡烛熄灭对比、简易二氧化碳灭火器产气喷射与灭火原理归纳，理解隔绝氧气、降低温度至着火点以下和清除可燃物三种途径。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/white-phosphorus-combustion-textbook",
+        [
+          "未解锁",
+          "九年级上册 · 第七单元",
+          "燃烧条件的探究（教材同步版）",
+          "呈现铜片上白磷与红磷、水中白磷的三组对照实验，配合微观氧分子碰撞视角直观验证可燃物、与氧气接触和温度达到着火点三大燃烧条件。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/common-metals",
+        [
+          "未解锁",
+          "九年级下册 · 第一单元",
+          "常见金属的性质（教材同步版）",
+          "按人教版四站实验观察金属物理特性、铜片加热氧化、镁锌铁铜与稀酸反应速率对比与验氢，以及金属与盐溶液的置换规律。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/iron-rust-protection",
+        [
+          "未解锁",
+          "九年级下册 · 第一单元",
+          "铁的锈蚀与防护",
+          "用四支对照试管并排观察铁钉生锈条件，并比较涂油、油漆和镀锌的防护效果。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/iron-rusting-textbook",
+        [
+          "未解锁",
+          "九年级下册 · 第一单元",
+          "铁钉生锈条件的探究（教材同步版）",
+          "连续追踪七天周期内干燥空气、隔绝氧气植物油封蒸馏水及潮湿空气三支对照试管内铁钉的锈蚀演变，微观展现氧气和水共同作用过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/salt-purification",
+        [
+          "未解锁",
+          "九年级下册 · 第二单元",
+          "粗盐中难溶性杂质的去除（教材同步版）",
+          "按人教版四站实验完成粗盐称量溶解、过滤“一贴二低三靠”、蒸发皿加热搅拌至较多固体析出后余热蒸干，以及精盐称量与产率误差分析。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/solubility-curves",
+        [
+          "未解锁",
+          "九年级下册 · 第二单元",
+          "溶解度与溶解度曲线",
+          "结合温度、溶解度曲线和溶液状态，解释曲线点线面的化学意义。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/solubility-equilibrium",
+        [
+          "未解锁",
+          "九年级下册 · 第二单元",
+          "溶解度与溶解度曲线（教材同步版）",
+          "通过氯化钠与硝酸钾饱和溶液转化、温度影响对照及 KNO₃/NaCl/Ca(OH)₂ 三曲线交互读取，理解饱和状态、溶解度曲线与降温/蒸发结晶方法。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/solute-mass-fraction",
+        [
+          "未解锁",
+          "九年级下册 · 第二单元",
+          "溶质质量分数",
+          "通过溶质、溶剂和溶液质量的可视化关系，解释溶质质量分数的含义与计算。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/ph-acidity-alkalinity",
+        [
+          "未解锁",
+          "九年级下册 · 第三单元",
+          "pH 与酸碱性",
+          "通过 pH 标尺、指示剂颜色和常见物质位置理解溶液酸碱性强弱。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/common-acids-bases",
+        [
+          "未解锁",
+          "九年级下册 · 第三单元",
+          "常见酸、碱的化学性质（教材同步版）",
+          "按人教版四站实验观察石蕊酚酞指示剂变色、稀酸与金属及氧化铁反应、碱与非金属氧化物反应以及酸碱中和放热与溶液导电性变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/acid-base-neutralization",
+        [
+          "未解锁",
+          "九年级下册 · 第三单元",
+          "酸碱中和反应",
+          "同步观察盐酸滴入氢氧化钠溶液时的酚酞褪色现象与离子结合过程，理解中和反应的微观本质。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/salts-double-displacement",
+        [
+          "未解锁",
+          "九年级下册 · 第三单元",
+          "常见盐与复分解反应",
+          "通过离子交换、沉淀、气体和水的生成条件，解释常见盐参与的复分解反应。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/hou-soda-process",
+        [
+          "未解锁",
+          "九年级下册 · 第三单元",
+          "侯氏制碱法",
+          "探索三维制碱厂的吸氨、碳化、过滤、煅烧和母液循环，观察纯碱与氯化铵联产及氨泄漏应急演示。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/gas-identification",
+        [
+          "未解锁",
+          "实验与拓展 · 综合实验",
+          "常见气体鉴别",
+          "对比常见气体的检验试剂、操作方法、实验现象和判断依据，形成证据链。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/carbon-isotopes",
+        [
+          "未解锁",
+          "实验与拓展 · 科学拓展",
+          "碳的同位素",
+          "切换碳-12、碳-13与碳-14的三维原子模型，通过同位素对比和核子计数，理解质子数相同、中子数不同。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/hydrogen-chlorine-combustion",
+        [
+          "未解锁",
+          "实验与拓展 · 拓展实验",
+          "氯气与氢气燃烧",
+          "结合实验视频与三维分子模型，观察氢气在氯气中燃烧的现象、氯化氢的生成及反应前后的原子守恒。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-chemistry/physical-chemical-changes",
+        [
+          "未解锁",
+          "实验与拓展 · 拓展实验",
+          "物质的变化和性质",
+          "通过沸腾、蜡熔化、沉淀、产气与气体性质五个场景辨别物理变化和化学变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ]
+    ]
+  },
+  "初中生物": {
+    "url": "https://qingyelab.com/courseware/junior-biology",
+    "total": "12",
+    "free": "2",
+    "cards": [
+      [
+        "https://qingyelab.com/courseware/junior-biology/seed-germination",
+        [
+          "免费",
+          "七年级下册 · 第一章",
+          "种子萌发的环境条件",
+          "对比水分、空气和温度条件，探究种子萌发所需的环境条件。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-biology/muscle-movement",
+        [
+          "免费",
+          "八年级上册 · 第六章",
+          "骨、关节和肌肉的配合",
+          "观察骨、关节和骨骼肌在屈伸动作中的配合，理解运动系统的协作。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-biology/microscope-observation",
+        [
+          "未解锁",
+          "七年级上册 · 第二章",
+          "显微镜的使用与观察",
+          "操作显微镜调焦、照明和装片移动，理解放大倍数、视野与物像方向。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-biology/paramecium-life",
+        [
+          "未解锁",
+          "七年级上册 · 第三章",
+          "草履虫的生命活动",
+          "观察草履虫的运动、摄食、消化和排泄，理解单细胞生物的生命活动。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-biology/flower-reproduction",
+        [
+          "未解锁",
+          "七年级下册 · 第一章",
+          "开花、传粉、受精和结果",
+          "联动观察开花、传粉、受精和结果，理解花的结构与果实、种子的形成。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-biology/plant-transport",
+        [
+          "未解锁",
+          "七年级下册 · 第二章",
+          "植物的吸水、运输与蒸腾",
+          "追踪水分从根到叶的运输与散失，理解吸水、运输和蒸腾的联系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-biology/food-digestion",
+        [
+          "未解锁",
+          "七年级下册 · 第二章",
+          "食物在消化道中的旅程",
+          "沿消化道追踪食物的变化，观察不同消化器官的作用与营养物质的吸收。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-biology/breathing-exchange",
+        [
+          "未解锁",
+          "七年级下册 · 第三章",
+          "呼吸运动与气体交换",
+          "观察呼吸肌活动、胸廓容积变化与肺部气体交换，区分通气与扩散。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-biology/heart-pumping",
+        [
+          "未解锁",
+          "七年级下册 · 第四章",
+          "心脏的结构与泵血过程",
+          "观察心脏各腔室、瓣膜与血管的配合，理解收缩舒张如何推动血液循环。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-biology/urine-formation",
+        [
+          "未解锁",
+          "七年级下册 · 第五章",
+          "尿液的形成与排出",
+          "追踪肾单位中的滤过与重吸收，理解尿液形成及排出的过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-biology/eye-imaging",
+        [
+          "未解锁",
+          "八年级上册 · 第六章",
+          "眼球成像与近视矫正原理",
+          "观察光线通过眼球成像的过程，对比正常视力、近视及透镜矫正。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/junior-biology/ear-hearing",
+        [
+          "未解锁",
+          "八年级上册 · 第六章",
+          "耳的结构与听觉形成",
+          "追踪声音从外耳、中耳到内耳的传递，理解听觉形成的过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ]
+    ]
+  },
+  "高中数学": {
+    "url": "https://qingyelab.com/courseware/senior-math",
+    "total": "20",
+    "free": "0",
+    "cards": [
+      [
+        "https://qingyelab.com/courseware/senior-math/conic-sections-birth",
+        [
+          "未解锁",
+          "专题模块 · 解析几何",
+          "圆锥曲线的诞生",
+          "调整平面与圆锥的夹角，观察圆、椭圆、抛物线和双曲线的形成，通过丹德林球探索焦点与几何定义。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/double-hook-function",
+        [
+          "未解锁",
+          "专题模块 · 解析几何",
+          "对勾函数",
+          "通过列表描点、原点对称和三维圆锥截切探究 y=x+1/x，联动动点、极值、渐近线与函数性质。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/trigonometric-functions-birth",
+        [
+          "未解锁",
+          "专题模块 · 函数专题",
+          "三角函数的诞生",
+          "联动观察单位圆、圆柱螺旋线与正弦图像，通过角度调节、动态演示和多视角切换，理解圆周运动与三角函数的联系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/cosine-function-birth",
+        [
+          "未解锁",
+          "专题模块 · 函数专题",
+          "余弦函数的诞生",
+          "联动圆柱螺旋线、单位圆与余弦图像，调节点的位置 α 和曲线转角 φ，观察 y = cos(α + φ) 的变化，支持动态演示、多视角和圆柱质感调节。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/tangent-function-birth",
+        [
+          "未解锁",
+          "专题模块 · 函数专题",
+          "正切函数的诞生",
+          "通过单位圆、正切线和激光光点联动演示正切函数图像，观察渐近线、正负变化和 π 周期，支持四步演示、多视角和质感调节。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-cube-section-paper-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 全真模拟",
+          "正方体截面与外接球（高考数学全真模拟卷）",
+          "以全真模拟试卷四道解答题立体互动展开：第 18 题三维破纸正方体正六边形截面与外接球、第 19 题切线放缩、第 20 题错位相减、第 21 题椭圆定圆包络，配合实时手写黑板演练。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-2025-n1-17-sphere-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "四棱锥外接球与异面直线夹角（2025 新课标Ⅰ卷第17题）",
+          "以 2025 新课标Ⅰ卷数学实体考卷破纸呈现第 17 题四棱锥 P-ABCD：三维演示面面垂直判定、四点共球球心 O 落于底面证明，以及异面直线 AC 与 PO 所成角余弦值建系求解，联动右侧实时粉笔黑板。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-2025-n2-17-fold-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "直角梯形动态翻折与二面角（2025 新课标Ⅱ卷第17题）",
+          "以 2025 新课标Ⅱ卷数学实体考卷破纸呈现第 17 题：支持 0°~180° 连续拖动直角梯形沿 EF 翻折至 60° 二面角，直观验证面面平行证线面平行，并以垂足 O 建系求解二面角正弦值 √42/7。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-2025-beijing-17-pyramid-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "双等腰直角四棱锥线面平行与线面角（2025 北京卷第17题）",
+          "以 2025 北京卷数学实体考卷破纸呈现第 17 题双等腰直角底面四棱锥 P-ABCD：动态构作平行四边形 FGMN 证 FG∥面PAB，建系求面 PCD 法向量与线面角投影直角三角形，算出 sinθ = √3/3。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-2025-shanghai-18-cone-parallel-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "圆锥侧面积展开与动点线面平行（2025 上海卷第18题）",
+          "以 2025 上海卷数学实体考卷破纸呈现第 18 题圆锥立体几何：动态展开圆锥侧面求侧面积 2π，实时展示底面圆弧动点与中位线平行平面 QM∥面PBD，配手写粉笔黑板逐步推导。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-2025-tianjin-17-cube-angle-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "正方体线面垂直、二面角与等体积滑移（2025 天津卷第17题）",
+          "以 2025 天津卷数学实体考卷破纸呈现第 17 题棱长为 4 的正方体：三维直观证明 GF⊥面EBF、求解二面角余弦值 4/5，并通过动点等体积滑移换底秒算三棱锥体积 32/3。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-shot-prob-n1-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "投篮概率决策树与截断无记忆性（2026 新课标Ⅰ卷第17题）",
+          "以 2026 新课标Ⅰ卷数学实体考卷破纸立起 3D 发光投篮概率决策树与理论/蒙特卡洛双层柱阵，直观演示至多 N 次投篮分布列、尾概率 (1-p)^k 与截断无记忆性边界警示。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-ellipse-focal-n1-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "椭圆焦点弦、面积比与角正切最值（2026 新课标Ⅰ卷第18题）",
+          "以 2026 新课标Ⅰ卷数学实体考卷破纸升起 3D 光学坐标台：连续调节过左焦点动直线斜率 k，实时联动椭圆焦点弦、△PQR 与 △PFO 面积 3 倍关系及 tan∠PQR 最小值推导。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-pyramid-angle-n2-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "三棱锥垂直链与线面角正弦值（2026 新课标Ⅱ卷第16题）",
+          "以 2026 新课标Ⅱ卷数学实体考卷破纸呈现第 16 题三棱锥 A-BCD：逐步点亮三段垂直推导链证 CD⊥AB，以 E 为原点建系求法向量，动态展开射影直角三角形与线面角正弦值 √6/3。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-ellipse-locus-n2-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "椭圆动点轨迹与垂线交点解析（2026 新课标Ⅱ卷第18题）",
+          "以 2026 新课标Ⅱ卷数学实体考卷破纸升起 3D 解析几何光学展台：拖动椭圆上动点 A 实时追踪两条垂线交点 M 的轨迹曲线，联动对称中心与平移曲线方程完整推导。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-deriv-convex-n2-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "指数函数切线定参与差函数单调求界（2026 新课标Ⅱ卷第19题）",
+          "以 2026 新课标Ⅱ卷数学实体考卷破纸呈现第 19 题导数压轴：在 3D 光学函数展台上实时操控 f(x)=xe^x+ax+b 切线定参、差函数单调极值边界与对称中心二阶导临界点。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-prism-plane-beijing-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "直三棱柱线面平行与二面角（2026 北京卷第18题）",
+          "以 2026 北京卷数学实体考卷破纸呈现第 18 题直三棱柱：支持切换条件①②③对比验证唯一性，动态追踪动点比例 λ 下线面平行与平面 PAD/PDE 二面角余弦值 2/3。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-deriv-intersect-beijing-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "导数极值与旋转直线交点个数（2026 北京卷第20题）",
+          "以 2026 北京卷数学实体考卷破纸呈现第 20 题导数解答题：在 3D 光学坐标展台上交互旋转切线与过定点直线，实时统计交点个数变化与导数极值临界状态。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-2026-shanghai-16-octant-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "正方体绕体对角线旋转与第一卦限（2026 上海卷第16题）",
+          "以 2026 上海卷数学实体考卷破纸呈现第 16 题压轴单选：三维实时旋转正方体绕体对角线 AC₁ 一周，结合正三角形截面内切圆与坐标平面边界，一眼看穿顶点 C 仅经过 1 个卦限。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-math/math-2026-tianjin-18-ellipse-tan-3d",
+        [
+          "未解锁",
+          "高考真题与模拟 · 高考真题",
+          "椭圆内切圆切线弦与双切线斜率比守恒（2026 天津卷第18题）",
+          "以 2026 天津卷数学实体考卷破纸呈现第 18 题解析几何：在 3D 光学坐标台上拖动切点与椭圆动点，动态验证内切圆切线弦性质与双切线斜率比守恒定律。",
+          "打开互动网页",
+          "→"
+        ]
+      ]
+    ]
+  },
+  "高中化学": {
+    "url": "https://qingyelab.com/courseware/senior-chemistry",
+    "total": "90",
+    "free": "8",
+    "cards": [
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/sodium-water-reaction-micro",
+        [
+          "免费",
+          "必修一 · 物质结构与元素化合物 · 第二章",
+          "钠与水反应（含微观）",
+          "同步观察钠与水反应的宏观动画和微观粒子变化，理解氢气、氢氧化钠的生成与酚酞显色。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/periodic-table-3d",
+        [
+          "免费",
+          "必修一 · 物质结构与元素化合物 · 第四章",
+          "元素周期表与原子结构",
+          "三维晶柱周期表四步排布演进、8大周期律维度变形与单周期/主族抽离对比；支持118号元素核外电子手撕逐级电离、s/p/d丝状流云体积轨道、1–36号构造原理阶梯、半径比较三步法、电负性拔河与短周期元素推断。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/sulfuric-acid-dehydration",
+        [
+          "免费",
+          "必修二 · 化学反应与有机化合物 · 第一章",
+          "浓硫酸的脱水性——蔗糖炭化实验",
+          "观察蔗糖由黄褐到炭化膨胀的连续变化，理解浓硫酸的脱水性。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/water-composition",
+        [
+          "免费",
+          "选择性必修一 · 化学反应原理 · 第四章",
+          "电解池——水的电解",
+          "同步观察水电解的宏观实验与微观变化，对比氢气、氧气的体积曲线，并在断电后分别检验两种气体。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/vsepr-lab",
+        [
+          "免费",
+          "选择性必修二 · 物质结构与性质 · 第二章",
+          "杂化轨道与 VSEPR 分子构型",
+          "博物馆展厅中的九种分子动态模型，支持三视图缩略图、构型与杂化观察、σ／π 成键演示、自测和分子比较。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/common-crystal-cells",
+        [
+          "免费",
+          "选择性必修二 · 物质结构与性质 · 第三章",
+          "常见晶胞与晶体结构",
+          "观察常见晶胞的三维结构、配位数与均摊计数，探索晶胞密度、分数坐标、成键和分子间作用力。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/hydrogen-peroxide-oxygen",
+        [
+          "免费",
+          "实验与拓展 · 拓展实验",
+          "过氧化氢制取氧气",
+          "观察气密性检查、二氧化锰催化过氧化氢分解、排水集气与带火星木条检验，并联动微观分子变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/licoo2-recycle-2013-n1-3d",
+        [
+          "免费",
+          "高考真题 · 工艺流程",
+          "废旧钴酸锂电池回收（2013 全国Ⅰ卷第27题）",
+          "三维还原 2013 年新课标全国Ⅰ卷第 27 题废旧钴酸锂电池正极材料回收全流程：深度放电、双机械臂拆解分选、正极碱浸脱铝、80 ℃ 还原酸浸、精密沉钴与分拣出库，同屏联动题干设问与剖切视窗。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/iron-hydroxide-colloid",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第一章",
+          "氢氧化铁胶体的制备与鉴别",
+          "观察沸水中逐滴加入饱和氯化铁溶液后形成红褐色胶体，并与硫酸铜溶液对照，通过丁达尔效应鉴别胶体。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/ionic-reactions",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第一章",
+          "离子反应的发生条件与实质（教材同步版）",
+          "按人教版必修一第一章四站流程探究沉淀生成、酸碱中和热效应、复分解产气（碳酸盐分步质子化）与滴定电导率监测，从宏观现象直达离子反应实质。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/electrolyte-ionization-conductivity",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第一章",
+          "电解质的电离与溶液导电性（教材同步版）",
+          "对照干燥氯化钠固体、蒸馏水、氯化钠溶液与熔融氯化钠的导电实验，用宏微观视角演示水分子水合电离与自由移动离子的定向迁移。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/flame-reaction",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第二章",
+          "焰色反应",
+          "通过铂丝环和三维火焰，观察常见金属元素的特征焰色并完成检验记录。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chlorine-preparation",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第二章",
+          "氯气的实验室制取与性质",
+          "完成氯气的发生、净化、干燥、收集、性质检验与尾气吸收。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/brine-impurity-ion-removal",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第二章",
+          "用化学沉淀法去除粗盐中的杂质离子",
+          "依次用氯化钡、氢氧化钠和碳酸钠除去粗盐水中的硫酸根、镁离子和钙离子，过滤后用盐酸除去过量试剂。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/sodium-carbonate-bicarbonate",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第二章",
+          "碳酸钠与碳酸氢钠的性质对比（教材同步版）",
+          "全景呈现套管受热分解与澄清石灰水检验、溶解热效应及酚酞碱性对比、等质量与稀盐酸反应速率，联动碳酸根与碳酸氢根微观反应过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/sodium-peroxide-water",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第二章",
+          "过氧化钠与水的反应（教材同步版）",
+          "交互演示过氧化钠与水反应的放热、放气及带火星木条复燃检验、酚酞先变红后褪色的漂白现象，以及与二氧化碳反应的供氧原理与电子转移。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/flame-test",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第二章",
+          "金属的焰色试验（教材同步版）",
+          "还原铂丝蘸稀盐酸灼烧洗净、钠盐黄色火焰、透过蓝色钴玻璃排除黄光干扰观察钾盐浅紫色火焰，并对比锂、钙、铜、钡金属焰色与电子跃迁机制。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chlorine-water-photodecomposition",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第二章",
+          "新制氯水的性质与光照分解（教材同步版）",
+          "联动数字化三探头实时曲线与干燥、湿润有色布条对照实验，揭示氯水中氯气分子、次氯酸分子与氯离子的共存及次氯酸光照分解机理。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/amount-of-substance",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第二章",
+          "物质的量 · 摩尔质量 · 气体摩尔体积",
+          "以水、铁和氢气三个主题联结宏观质量、微观粒子数与气体体积，观察完整分子运动和铁晶格振动。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/iron-steam-reaction",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第三章",
+          "铁与水蒸气的反应",
+          "演示铁在高温下与水蒸气反应、排水收集氢气及安全验纯流程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/iron-ion-conversion",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第三章",
+          "铁及其化合物的性质与 Fe²⁺/Fe³⁺ 转化",
+          "用硫氰化钾、过氧化氢、铁粉和氢氧化钠对照，观察 Fe²⁺ 与 Fe³⁺ 的鉴别和相互转化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/molar-solution-preparation",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第三章",
+          "配制一定物质的量浓度的溶液",
+          "称量硫酸铜晶体，在烧杯中溶解后转移到容量瓶，洗涤、定容并摇匀。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/blast-furnace-ironmaking",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第三章",
+          "高炉炼铁",
+          "旋转观察高炉厂区与炉体剖面，调节热风、焦比、矿石品位和石灰石用量，探究还原、造渣与炉况变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/green-vitriol-pyrite-cinder",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第三章",
+          "硫铁矿烧渣制备绿矾",
+          "探索烧渣酸浸、过滤、铁离子还原、调 pH 除铝和冷却结晶的三维工艺，调节生产条件，通过 KSCN 检验、产品判定和安全演示理解铁及其化合物。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/iron-ion-conversion-2d",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第三章",
+          "铁盐和亚铁盐 · 2D版",
+          "用二维实验对照观察铁盐显色检验、铁粉还原与清液氧化，以及两种氢氧化物的生成和变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/ferrous-hydroxide-oxidation",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第三章",
+          "氢氧化亚铁的生成与氧化变色",
+          "观察氢氧化亚铁的生成及白色、灰绿色、红褐色的氧化变化，支持时间轴回拖和四态对照。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/aluminum-amphoteric",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第三章",
+          "铝、氧化铝与氢氧化铝的两性探究（教材同步版）",
+          "按人教版必修一第三章四站对照探究铝片与稀盐酸、氢氧化钠溶液反应、氢氧化铝沉淀两性溶解以及铝三角定量转化曲线，直观掌握两性金属与两性氢氧化物规律。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/fecl3-sulfide-inquiry",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第三章",
+          "FeCl₃ 与 H₂S、Na₂S 反应探究",
+          "对比三氯化铁溶液分别与硫化氢、硫化钠溶液的滴加顺序对照实验，观测浊液析出、黑色硫化亚铁沉淀及淡黄色单质硫与溶液 pH 的竞争关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/periodic-trends",
+        [
+          "未解锁",
+          "必修一 · 物质结构与元素化合物 · 第四章",
+          "同周期、同主族元素性质的递变规律（教材同步版）",
+          "按人教版必修一第四章实验活动 3 四站流程探究碱金属与水反应、卤素单质置换、镁与冷水/热水反应及第三周期氢氧化物碱性强弱对比，同步联动周期表定位与性质递变曲线。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/sulfur-dioxide",
+        [
+          "未解锁",
+          "必修二 · 化学反应与有机化合物 · 第一章",
+          "二氧化硫的制取与性质",
+          "制取并检验二氧化硫的酸性、还原性、漂白性与尾气吸收。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/nitrogen-oxides-conversion",
+        [
+          "未解锁",
+          "必修二 · 化学反应与有机化合物 · 第一章",
+          "一氧化氮与二氧化氮的转化",
+          "观察 NO 的制取、收集、氧化及 NO₂ 的吸收与尾气处理。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/copper-nitric-acid-reaction",
+        [
+          "未解锁",
+          "必修二 · 化学反应与有机化合物 · 第一章",
+          "铜与硝酸反应",
+          "对比铜与稀硝酸、浓硝酸反应的气体产物与溶液颜色变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/ammonia-preparation",
+        [
+          "未解锁",
+          "必修二 · 化学反应与有机化合物 · 第一章",
+          "氨气的实验室制取",
+          "完成氨气的发生、干燥、收集、检验和尾气处理。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/sulfur-species-conversion",
+        [
+          "未解锁",
+          "必修二 · 化学反应与有机化合物 · 第一章",
+          "不同价态含硫物质的转化（教材同步版）",
+          "按人教版必修二第五章实验活动 5 四站流程探究 -2、0、+4、+6 价含硫物质的氧化还原转化，涵盖硫化物还原性、铜与浓硫酸反应（图 5-6）、铁硫放热化合及亚硫酸钠双重性验证。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/reaction-rate-factors",
+        [
+          "未解锁",
+          "必修二 · 化学反应与有机化合物 · 第二章",
+          "化学反应速率的影响因素",
+          "对照浓度、温度对硫代硫酸钠与硫酸反应速率的影响，观察浑浊出现的快慢。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/ethanol-acetic-properties",
+        [
+          "未解锁",
+          "必修二 · 化学反应与有机化合物 · 第三章",
+          "乙醇、乙酸的主要性质",
+          "对照乙醇燃烧、铜丝催化氧化和乙酸的酸性、与碳酸盐反应及酯化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/ethanol-sodium-hydrogen-purity",
+        [
+          "未解锁",
+          "必修二 · 化学反应与有机化合物 · 第三章",
+          "乙醇与钠反应及氢气验纯",
+          "观察钠与无水乙醇反应放出氢气，完成倒置收集、排气和两次验纯。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/glucose-fermentation",
+        [
+          "未解锁",
+          "必修二 · 化学反应与有机化合物 · 第三章",
+          "葡萄糖的分解 · 酿酒中的化学变化",
+          "沿同一时间轴观察加曲、翻拌、发酵与揭盖，结合葡萄糖转化为乙醇和二氧化碳的微观守恒示意。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/baijiu-ethanol-libai",
+        [
+          "未解锁",
+          "必修二 · 化学反应与有机化合物 · 第三章",
+          "酱香白酒 · 乙醇的生成与氧化（李白叙事版）",
+          "以李白叙事串联酱香白酒酿造，观察乙醇的生成、蒸馏与氧化，区分陶坛陈酿和教材实验条件。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/seawater-bromine-extraction",
+        [
+          "未解锁",
+          "必修二 · 化学反应与有机化合物 · 第四章",
+          "海水提溴",
+          "同步观察氧化吹出、吸收富集、再氧化蒸馏与冷凝收集的宏观过程和微观粒子变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/hydrogen-chlorine-bond-energy",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第一章",
+          "断键与成键的能量变化",
+          "以氢气和氯气生成氯化氢为例，联动观察化学键断裂、形成与反应能量曲线。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/ammonia-synthesis-process",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第二章",
+          "合成氨的生产流程",
+          "探索造气、净化、压缩、合成、冷凝分离与循环利用的三维工业流程，调节温度、压强和催化剂活性，观察化学平衡与生产条件的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/acid-base-titration",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第三章",
+          "酸碱中和滴定（教材同步版）",
+          "按人教版选择性必修一第三章第二节及实验活动 2 六站光学互动流程探究强酸强碱中和滴定突跃、酸碱式滴定管与量筒读数视差、指示剂选型变色、七步规范手势操作（排泡、半滴沾壁与冲壁）、系统误差分析及高锰酸钾/碘量法/莫尔法拓展滴定。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/ammonium-chloride-hydrolysis",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第三章",
+          "氯化铵溶液（氯化铵水解）",
+          "对照氯化铵溶液的酸性与水解粒子示意，观察铵根、水分子与氢离子的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/precipitation-dissolution-equilibrium",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第三章",
+          "沉淀溶解平衡（教材同步版）",
+          "按人教版选择性必修一第三章第四节实验 3-3 至 3-5 六站光学互动流程探究 AgCl 沉淀溶解动态平衡与晶面离子交换、升温稀释与同离子效应移动、碳酸钙溶解除垢、AgCl/AgI/Ag₂S 与 Mg(OH)₂/Fe(OH)₃ 沉淀转化、莫尔法分步沉淀及 pM–pX 溶度积直线解析。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/single-liquid-galvanic-cell",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第四章",
+          "单液原电池",
+          "同步观察锌—铜—稀硫酸单液原电池的宏观现象与微观粒子变化，理解化学能向电能的转化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/salt-bridge-galvanic-cell",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第四章",
+          "盐桥双液原电池",
+          "同步观察锌铜双液原电池的宏观现象与微观变化，理解电极反应、电子流向及盐桥维持电中性的作用。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/hydrogen-oxygen-fuel-cell",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第四章",
+          "氢氧燃料电池工作原理",
+          "同步观察氢氧燃料电池的宏观现象与微观变化，理解电极反应、电子流向和氢氧根离子的迁移。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/lithium-ion-battery",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第四章",
+          "锂离子电池的充放电",
+          "观察锂离子与电子在充放电时的迁移，对照石墨负极的可逆变化与界面膜增长，理解当前电量和容量衰减的区别。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/copper-chloride-electrolysis",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第四章",
+          "电解氯化铜溶液",
+          "同步观察电解氯化铜溶液的实验视频与微观过程，理解阴极析铜、阳极产生氯气及离子和电子的迁移。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/copper-electroplating",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第四章",
+          "铜的电镀",
+          "同步观察铁片表面铜镀层形成及阴、阳极微观反应过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/salt-bridge-galvanic-cell-kcl",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第四章",
+          "盐桥原电池（KCl 盐桥）",
+          "同步观看锌铜原电池宏观视频和微观动画，观察电子流向、KCl 盐桥离子迁移与电极变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/magnesium-air-car",
+        [
+          "未解锁",
+          "选择性必修一 · 化学反应原理 · 第四章",
+          "镁—空气原电池小车",
+          "调节电极浸入深度、间距与正对面积，联动观察小车、相对电流与微观电子迁移。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/thiosulfate-structure",
+        [
+          "未解锁",
+          "选择性必修二 · 物质结构与性质 · 第二章",
+          "硫代硫酸根的结构与性质",
+          "联动硫代硫酸根四面体结构、端基硫配位及遇酸生成硫沉淀的宏微观变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/crystal-structure-gallery",
+        [
+          "未解锁",
+          "选择性必修二 · 物质结构与性质 · 第三章",
+          "晶体结构数字展厅",
+          "通过三维晶体模型观察晶胞、粒子排列与空间结构，探索晶体结构与性质。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/prussian-blue-crystal",
+        [
+          "未解锁",
+          "选择性必修二 · 物质结构与性质 · 第三章",
+          "普鲁士蓝晶体结构",
+          "旋转观察混合价铁与氰根桥联，切换晶胞、配位、空位与结晶水视图，并通过无隙并置搭建晶体。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/turnbull-blue-crystal",
+        [
+          "未解锁",
+          "选择性必修二 · 物质结构与性质 · 第三章",
+          "滕氏蓝晶体结构",
+          "旋转观察滕氏蓝的混合价铁与氰根桥联，切换晶体、晶胞和八面体配位，并通过无隙并置搭建晶体。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/functional-group-tests",
+        [
+          "未解锁",
+          "选择性必修三 · 有机化学基础 · 第一章",
+          "有机化合物中常见官能团的检验",
+          "用三氯化铁、溴水、银氨溶液和新制氢氧化铜对照检验酚、醛和羧基。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/ethylene-preparation",
+        [
+          "未解锁",
+          "选择性必修三 · 有机化学基础 · 第二章",
+          "乙烯的实验室制取",
+          "演示乙醇在浓硫酸作用下制取乙烯及性质检验。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/acetylene-preparation",
+        [
+          "未解锁",
+          "选择性必修三 · 有机化学基础 · 第二章",
+          "乙炔的实验室制取",
+          "演示电石与水制取乙炔、净化、收集和性质检验。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/ethyl-acetate-preparation",
+        [
+          "未解锁",
+          "选择性必修三 · 有机化学基础 · 第三章",
+          "乙酸乙酯的制备与性质",
+          "乙醇与乙酸在浓硫酸催化下加热，蒸馏得到乙酸乙酯，并在饱和碳酸钠中分层。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/hydrogen-purity-test",
+        [
+          "未解锁",
+          "实验与拓展 · 拓展实验",
+          "氢气验纯",
+          "演示氢气发生、排尽空气、取样验纯及安全收集流程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/hydrogen-chloride-fountain",
+        [
+          "未解锁",
+          "实验与拓展 · 拓展实验",
+          "氯化氢喷泉实验",
+          "通过喷泉实验认识氯化氢极易溶于水及所得溶液的酸性。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/oxygen-upward-air",
+        [
+          "未解锁",
+          "实验与拓展 · 拓展实验",
+          "向上排空气法制取氧气",
+          "观察过氧化氢制氧、向上排空气收集、瓶口验满与瓶内检验，结合微观动画理解气体流动和扩散。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/pbs-lead-2026-hunan-3d",
+        [
+          "未解锁",
+          "高考真题 · 工艺流程",
+          "硫化铅精矿制高纯铅（2026 湖南卷第16题）",
+          "三维还原 2026 年湖南卷化学第 16 题湿法炼铅全流程：加压氧化浸出、乙二胺（en）配位除杂、沉铅转化与高温还原炼铅，同屏联动题干设问、化学方程式与剖切视窗。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-yunnan-15-au-ag-mn3sb-3d",
+        [
+          "未解锁",
+          "高考真题 · 工艺流程",
+          "褐铁矿提金、控 pH 沉锰与 Mn₃Sb 晶胞（2025 云南卷第15题）",
+          "三维全景还原 2025 云南卷化学第 15 题褐铁矿酸浸循环、铜氨催化氧浸提金、精准控 pH 8.0 除杂防析锰与 L1₂ 型 Mn₃Sb 十二配位立方八面体晶胞。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-hebei-16-chromite-loop-3d",
+        [
+          "未解锁",
+          "高考真题 · 工艺流程",
+          "铬铁矿闭环制重铬酸钾与五羰基铁还原（2025 河北卷第16题）",
+          "三维呈现 2025 河北卷化学第 16 题铬铁矿富氧熔碱煅烧、四相滤渣缓冲浸取、0.4~0.6 MPa 加压 CO₂ 酸化黄转橙红结晶与 Fe(CO)₅ 还原闭环回收钾资源。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-hunan-16-nodule-complex-3d",
+        [
+          "未解锁",
+          "高考真题 · 工艺流程",
+          "深海多金属结核分离提取与协同萃取（2025 湖南卷第16题）",
+          "三维呈现 2025 湖南卷化学第 16 题深海多金属结核 SO₂ 还原酸浸、200 ℃ 高压晶态沉铁与 pH 5.2 沉铝、两级梨形分液漏斗双相协同萃取及反式八面体配合物。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/crcl3-soxhlet-2025-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "无水 CrCl₃ 与 [CrCl₃(THF)₃] 制备（2025 八省联考第15题）",
+          "三维呈现 2025 年八省联考化学第 15 题综合制备实验：N₂ 载气与 CCl₄ 660℃ 管式炉氯化、无水 CrCl₃ 升华凝华、NaOH 尾气吸收光气及索氏提取器连续虹吸回流合成 [CrCl₃(THF)₃]，支持堵管爆裂演示与同屏精讲。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-national-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "混合盐中 SO₄²⁻ 含量测定（2026 全国理综第26题）",
+          "三维呈现 2026 全国理综化学第 26 题浓盐酸稀释与 GHS 防护、酸化煮沸除碳与 BaCrO₄ 沉淀转化、一贴二低三靠规范过滤对照及碘量法 Na₂S₂O₃ 滴定核算。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-national-26-iodine-recovery-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "沉淀法从含碘废液中回收碘（2025 全国理综第26题）",
+          "三维呈现 2025 全国理综化学第 26 题 65 ℃ 还原沉碘生成白色 CuI、氯水淀粉检验沉淀完全、浓硝酸氧化及 115 ℃ 冰水冷指碘升华凝华纯化全流程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2026-shanghai-1-nitroprusside-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "硝普钠的制备与热重结晶水测定（2026 上海卷第一大题）",
+          "三维呈现 2026 上海卷第一大题 85 ℃ 水浴恒压滴液与 pH 8.0 控碱、双层热夹套趁热过滤析宝石红晶体、八面体 [Fe(CN)₅(NO)]²⁻ 构型与 TGA 热重失水曲线。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-shaanjin-15-cobalt-sac-edta-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "糖精钴制备与 EDTA 滴定定结晶水（2025 陕晋宁青第15题）",
+          "三维呈现 2025 陕晋宁青卷化学第 15 题近沸配位合成、冰浴骤冷析粉红针晶、布氏抽滤三洗验净 Cl⁻ 与 50~60 ℃ EDTA 螯合滴定及尖嘴气泡误差微距演示。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-fujian-12-kfes2-chain-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "KFeS₂ 制备、纯度测定与 1D 铁硫链单晶（2025 福建卷第12题）",
+          "三维呈现 2025 福建卷化学第 12 题 900 ℃ 瓷坩埚高温焙烧、水煮抽滤除硫渣、磷酸掩蔽 Fe³⁺ 重铬酸钾滴定纯度与共边 [FeS₄] 四面体一维铁硫链单晶结构。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-sichuan-16-salen-mn-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "Salen-MnLCl 配合物合成与碘量法返滴定（2025 四川卷第16题）",
+          "三维呈现 2025 四川卷化学第 16 题 65~70 ℃ 水浴球形冷凝鼓空气合成、布氏抽滤与乙醇洗涤、四方锥螯合配位构型及维生素 C 还原碘量法返滴定测定组成。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2026-tianjin-15-li2o2-lab-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "Li₂O₂ 合成制备与 KMnO₄ 纯度测定（2026 天津卷第15题）",
+          "三维呈现 2026 天津卷化学第 15 题控温 ≤40 ℃ 三颈烧瓶合成、乙醇醇析与真空干燥、航天潜艇 CO₂ 供氧防潮对照及紫红 KMnO₄ 酸式滴定管纯度测定。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-guangxi-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "巯基乙酸制备提纯、碘量法反滴定与红外光谱（2026 广西卷第15题）",
+          "三维呈现 2026 广西卷化学第 15 题氮气保护水浴合成、萃取分液干燥过滤减压蒸馏五步提纯、碘量法反滴定与 Nicolet FTIR 双谱对比 S—H/S—S 峰及锌粒还原。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-fujian-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "无水 Cu(NO₃)₂ 隔绝水汽制备、真空升华与晶胞（2026 福建卷第12题）",
+          "三维呈现 2026 福建卷化学第 12 题球形干燥管隔绝水汽制备、120 ℃ 油浴热解防吸粉、200 ℃ 先关活塞后升温真空升华凝华针晶与无水 Cu(NO₃)₂ 三维空间网晶胞。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-shandong-18-polyester-lab-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "不饱和聚酯制备与酸值滴定（2025 山东卷第18题）",
+          "三维呈现 2025 山东卷化学第 18 题氮气保护 190~200 ℃ 缩聚反应、维格罗分馏柱回流二醇与直形冷凝除水、取样定容及碱式滴定管 KOH-乙醇酚酞终点测酸值。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-benzophenone-lab-hunan-3d",
+        [
+          "未解锁",
+          "高考真题 · 综合实验",
+          "制备二苯甲酮简易实验装置（2026 湖南卷第10题）",
+          "三维呈现 2026 湖南卷化学第 10 题傅-克酰基化油浴回流、指形冷凝器长管 a 进短管 b 出错接对照、无水 CaCl₂ 球形干燥管防水解与倒扣漏斗防倒吸及二苯甲酮分子。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-jiangxi-17-co2-rh-cat-3d",
+        [
+          "未解锁",
+          "高考真题 · 反应原理",
+          "CO₂ 加氢双碳催化与 ZrO₂-Rh/Na⁺ 单原子调控（2025 江西卷第17题）",
+          "三维呈现 2025 江西卷化学第 17 题乙醇与二甲醚盖斯焓变比对、三途径 3D 势能面决速步、5000 kPa 微反四柱 GC 温控选择性与 ZrO₂-Rh/Na⁺ 单原子位点调控。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-hubei-19-cah2-fe2o3-cat-3d",
+        [
+          "未解锁",
+          "高考真题 · 反应原理",
+          "CaH₂ 低温还原 Fe₂O₃ 催化动力学与双途径势能面（2025 湖北卷第19题）",
+          "三维呈现 2025 湖北卷化学第 19 题低温石英管式还原炉与原位四探针电阻监测、途径 a/b 双轨 3D 势能面、对数电阻动力学与微水热重及 CaH₂ 耗水产氢双拉动平衡。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-gansu-17-acetylene-cat-3d",
+        [
+          "未解锁",
+          "高考真题 · 反应原理",
+          "乙炔选择性加氢与 Pd/W 单原子催化机理（2025 甘肃卷第17题）",
+          "三维呈现 2025 甘肃卷化学第 17 题乙炔选择性加氢固定床微反与 GC 选择性监测、Pd/W vs 纯 Pd 双催化剂 3D 势能面、一级速率方程与孤立 Pd 单原子弱 π 脱附转台。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-gansu-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 反应原理",
+          "CO₂ 催化加氢制 CH₄ 平衡与 3D 势能面（2026 甘肃卷第17题）",
+          "三维呈现 2026 甘肃卷化学第 17 题甲烷化与逆水煤气盖斯钟罩焓变、高压微反与 350 ℃ 转化率拐点四柱 GC、四过渡态 3D 势能面决速步 2.47 eV 及 *CO 双分支晶面转台。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-guizhou-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 反应原理",
+          "水冲压发动机 Mg+H₂O 燃烧与双路径势能面（2026 贵州卷第17题）",
+          "三维呈现 2026 贵州卷化学第 17 题 3000 K 水冲压绝热燃烧室剖视与增压推力、路径Ⅰ/Ⅱ 双轨 3D 势能面与 HMgOH 深势阱蓄积、量热平衡台及表面反应机理转盘。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-zhejiang-jun-17-cu-pt-cell-3d",
+        [
+          "未解锁",
+          "高考真题 · 结构有机",
+          "[Cu(NH₃)₄][PtCl₄] 四方晶胞与湿法制 CuBr（2025 浙江6月第17题）",
+          "三维呈现 2025 浙江 6 月选考化学第 17 题 Magnus 型四方配离子晶胞均摊与铜翠绿焰色、(H₂N)₃PO/(H₂N)₃PS 极性对比与 H₂S 检验、Cu₃FeS₄ 湿法浸出与抽滤制白色 CuBr。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2026-beijing-15-ferrate-3d",
+        [
+          "未解锁",
+          "高考真题 · 结构有机",
+          "高铁酸盐晶胞结构与净水歧化制备（2026 北京卷第15题）",
+          "三维呈现 2026 北京卷化学第 15 题 Na₂O₂ 共熔与浓 KOH 盐析制高纯 K₂FeO₄、紫红高铁酸根强氧化杀菌与 Fe(OH)₃ 胶体净水、3:1 键长 [FeO₄]²⁻ 四面体与三方 K₃NaFe₂O₈ 晶胞。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-shandong-16-iron-cell-3d",
+        [
+          "未解锁",
+          "高考真题 · 结构有机",
+          "尿素铁八面体与 α-Fe 体心立方催化晶胞（2025 山东卷第16题）",
+          "三维呈现 2025 山东卷化学第 16 题尿素平面共轭与羰基 O 配位 [Fe(H₂NCONH₂)₆]³⁺ 正八面体、Ar/H₂ 热解还原管炉及 α-Fe 体心立方体对角线相切与 m(001)/n(110) 截面活性剖视。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-2025-chongqing-18-benzofuran-synth-3d",
+        [
+          "未解锁",
+          "高考真题 · 结构有机",
+          "苯并呋喃-喹唑啉酮多步有机合成（2025 重庆卷第18题）",
+          "三维呈现 2025 重庆卷化学第 18 题亲核取代油浴回流、苯并呋喃五元环分子内闭环、Bruker 400 MHz ¹H-NMR 3:2:2:2:1 峰解析 10 种异构体与终产物多环高亮转台。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-chemistry/chem-hainan-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 结构有机",
+          "锗配合物、光致杜瓦苯折叠与反萤石晶胞（2026 海南卷第19题）",
+          "三维呈现 2026 海南卷化学第 19 题双膦螯合锗配合物孤电子对、365 nm 紫外光致 1,4-二锗代苯折叠成杜瓦苯型、CO₂/C₂H₂ 活化三维笼及立方反萤石晶胞密度公式核算。",
+          "打开互动网页",
+          "→"
+        ]
+      ]
+    ]
+  },
+  "高中地理": {
+    "url": "https://qingyelab.com/courseware/senior-geography",
+    "total": "93",
+    "free": "9",
+    "cards": [
+      [
+        "https://qingyelab.com/courseware/senior-geography/karst-landform",
+        [
+          "免费",
+          "高中地理 · 必修第一册 · 第四章",
+          "喀斯特地貌（溶洞、地下暗河）立体剖面",
+          "通过三维剖面观察峰丛、溶洞、地下暗河与地下水系统，理解喀斯特地貌的地表—地下空间联系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/karst-formation-recognition",
+        [
+          "免费",
+          "高中地理 · 必修第一册 · 第四章",
+          "喀斯特地貌的形成与识别",
+          "通过地表演变、天坑天窗、溶洞形成与滴石沉积视频，观察典型喀斯特地貌及其识别特征。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/permafrost-seasonal",
+        [
+          "免费",
+          "高中地理 · 必修第一册 · 第五章",
+          "冻土层季融与季冻立体演变",
+          "调节季节与地温条件，在三维土层剖面中观察活动层冻融、季节冻土变化及其对地表环境的影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/urban-spatial-structure",
+        [
+          "免费",
+          "高中地理 · 必修第二册 · 第二章",
+          "城市空间结构演变",
+          "在可旋转三维城市模型中切换 Burgess 同心圆与 Hoyt 扇形模式，联动比较功能区与付租能力曲线。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/moon-phase",
+        [
+          "免费",
+          "高中地理 · 选择性必修 1 · 第一章",
+          "月相变化与日地月空间相对位置",
+          "调节月相进程角，在三维日地月模型和地球观察窗口中理解月相、月龄与受光面的对应关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/fault-graben",
+        [
+          "免费",
+          "高中地理 · 选择性必修 1 · 第二章",
+          "构造地貌：断层与地堑地垒",
+          "操控断层位移与剖面参数，观察正断层、地堑和地垒的形成，并联系典型构造地貌案例。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/earth-os-climate-life-evolution",
+        [
+          "免费",
+          "高中地理 · 互动专题",
+          "气候与生命演化",
+          "在交互式地球模型中串联气候变迁与生命演化，观察环境变化和生物演进的长期关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/earth-os-temperature-simulator",
+        [
+          "免费",
+          "高中地理 · 互动专题",
+          "地球温度模拟器",
+          "调节影响地表能量收支的变量，对比地球温度的模拟结果。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/earth-os-solar-system",
+        [
+          "免费",
+          "高中地理 · 互动专题",
+          "太阳系",
+          "在太阳系总览中探索太阳、行星与轨道之间的空间关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/solar-structure",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第一章",
+          "太阳结构六层剖析模型",
+          "旋转并剖切太阳三维球壳，逐层观察核心、辐射区、对流区、光球层、色球层和日冕层的空间结构与太阳活动。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/earth-layer-structure",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第一章",
+          "地球的圈层结构",
+          "剖切、拆解地球的地壳、地幔、外核和内核，结合 P 波与 S 波传播现象，探究地球内部结构与外核的液态性质。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/atmosphere-composition-layers",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第二章",
+          "大气组成与垂直分布",
+          "从氮气、氧气及微量成分认识大气组成，沿高度观察对流层、平流层和高层大气，并联系云雨、臭氧、极光与流星等现象。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/atmospheric-heating",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第二章",
+          "大气受热过程",
+          "逐步观察太阳辐射、地面辐射与大气逆辐射，通过晴空和多云的昼夜对照实验解释温差，并观察叶面降温与结霜过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/thermal-circulation",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第二章",
+          "热力环流",
+          "在地理沙盘中分步探索热力环流的形成，切换海陆风、山谷风与城市热岛，调节昼夜和地表温差，观察气压与气流方向。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/mountain-inversion",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第二章",
+          "山地逆温现象立体气层分布",
+          "切换白天、傍晚和深夜并调节逆温强度，观察山坡辐射冷却、冷空气汇入谷底及垂直温度结构变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/water-cycle",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第三章",
+          "水循环全过程",
+          "比较海陆间循环、海上内循环与陆地内循环，观察蒸发、水汽输送、降水、下渗和径流过程，理解自然界水循环及其地理意义。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/senior-seawater-temperature",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第三章",
+          "海水的温度",
+          "在全球和北太平洋海温图上测温并逐月对比，操作探头读取垂直剖面，再比较三个海滨浴场的季节水温。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/senior-seawater-salinity-density-stratification",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第三章",
+          "海水盐度、密度与分层",
+          "称量等体积样水，观察水槽中不同密度水样的运动，并在河口选择测站与深度。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/senior-disaster-risk-mapping-evacuation",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第三章",
+          "灾害风险制图与疏散",
+          "对比河畔镇暴雨后的积水位置，叠加风险图层，再按道路通行和安置条件调整疏散路线。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/contour-landform-reading",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第四章",
+          "等高线地形：五大典型地貌判读",
+          "观察等高切割、垂直投影与线距疏密，对比山峰、山脊、山谷、鞍部和陡崖的立体图与俯视图特征。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/crescent-dune-evolution",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第四章",
+          "新月形沙丘演化过程与风向判断",
+          "推进新月形沙丘从起沙到推移的演化过程，调节携沙风速，并依据缓坡、陡坡和沙丘翼判断主导风向。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/wind-sand-landforms",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第四章",
+          "风沙地貌",
+          "观察风沙搬运、近地面颗粒运动与沉积分选，演示遇障积沙和沙丘迁移，并从三个实景视角判读新月形沙丘。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/wind-erosion-landforms",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第四章",
+          "风蚀蘑菇与雅丹地貌演化",
+          "观察携沙气流的近地面磨蚀、风蚀蘑菇与雅丹地貌演化，通过岩层纹理、原始轮廓对比和演示进度理解差异侵蚀与风向判读。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/senior-soil-profile-texture",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第五章",
+          "土壤剖面与质地",
+          "辨认校园土壤剖面，比较不同样本的颗粒沉降和土柱排水，用观察证据选择菜畦。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/senior-soil-salinization",
+        [
+          "未解锁",
+          "高中地理 · 必修第一册 · 第五章",
+          "土地盐碱化与治理",
+          "调节气候、灌溉与地下水位，观察土壤剖面的盐分运移和积盐过程，比较排水、覆盖等治理措施的效果。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/population-growth-urbanization",
+        [
+          "未解锁",
+          "高中地理 · 必修第二册 · 第一章",
+          "人口增长与城市化进程",
+          "沿社会发展时序联动观察出生率、死亡率、自然增长率和城市化水平，理解人口转变与城市发展的阶段特征。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/population-age-pyramid",
+        [
+          "未解锁",
+          "高中地理 · 必修第二册 · 第一章",
+          "人口年龄结构金字塔演变模型",
+          "推进人口结构演变，比较增长型、稳定型和收缩型年龄金字塔，并分析劳动力供给、人口红利与社会抚养压力。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/urban-utility-tunnel",
+        [
+          "未解锁",
+          "高中地理 · 必修第二册 · 第二章",
+          "城市地下综合管廊空间分层模型",
+          "在可交互三维剖面中调节剖切深度、设施启停与输送速度，观察燃气、水热及电力通信舱的地下空间分层。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/urban-land-rent",
+        [
+          "未解锁",
+          "高中地理 · 必修第二册 · 第二章",
+          "城市地租递减与土地利用分布",
+          "联动观察距市中心距离、地租曲线和商业、住宅、工业用地分布，理解城市土地利用的经济因素。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/counter-urbanization",
+        [
+          "未解锁",
+          "高中地理 · 必修第二册 · 第二章",
+          "逆城市化与郊区城市化流向对比",
+          "切换郊区城市化与逆城市化模式，观察人口在中心城区、郊区和乡村之间的迁移方向与空间变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/urban-drainage-flooding",
+        [
+          "未解锁",
+          "高中地理 · 必修第二册 · 第二章",
+          "城市排水与内涝",
+          "跟随雨水观察下渗、地表汇流与地下排水，探究雨水口堵塞、河道水位和调蓄措施对城市内涝的影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/location-factor-radar",
+        [
+          "未解锁",
+          "高中地理 · 必修第二册 · 第三章",
+          "工农业区位因素雷达评价模型",
+          "切换六个农业与工业典型案例，对照八项区位因素的稳定评分、主导因素与形成原因，比较不同产业的区位选择逻辑。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/qianyanzhou-vertical-agriculture",
+        [
+          "未解锁",
+          "高中地理 · 必修第二册 · 第三章",
+          "南方低山丘陵立体农业（千烟洲模式）",
+          "旋转低山丘陵立体模型，观察不同地形部位的农林配置、水土保持与千烟洲立体农业模式。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/mulberry-dike-pond",
+        [
+          "未解锁",
+          "高中地理 · 必修第二册 · 第三章",
+          "桑基鱼塘 · 生态农业",
+          "在三维珠三角基塘中追踪挖塘筑基、种桑养蚕、分层养鱼与塘泥壅桑，探究生态农业的循环利用和区域可持续发展。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/senior-transport-layout",
+        [
+          "未解锁",
+          "高中地理 · 必修第二册 · 第三章",
+          "交通运输布局",
+          "比较道路选线、站点覆盖与园区运输需求，在三维沙盘上规划通行与运输网络。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/earth-rotation",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第一章",
+          "地球的自转与地理意义",
+          "通过经纬定位、自转、昼夜交替、区时计算和日期变更五个模块，观察地球自转并探究其地理意义。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/earth-revolution",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第一章",
+          "地球的公转",
+          "沿六阶段三维轨道模型探究公转方向、轨道与焦点、公转周期、近日点与远日点速度、黄赤交角和太阳直射点回归。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/solar-motion-dome",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第一章",
+          "太阳视运动轨迹立体穹顶模型",
+          "调节纬度、节气和地方时，在立体穹顶中观察太阳视运动轨迹、方位、高度角与日影变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/time-zone-calculation",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第一章",
+          "时区划分与区时计算",
+          "结合经纬网与时区划分，交互计算区时并理解国际日界线。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/lithosphere-material-cycle",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第二章",
+          "岩石圈物质循环",
+          "观察三大类岩石与岩浆的相互转化，理解岩石圈物质循环过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/fold-terrain-inversion",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第二章",
+          "褶皱形成与地形倒置",
+          "连续演示水平岩层受挤压形成褶皱、差异侵蚀后地形倒置，并结合初期并存与倒置实景判读背斜、向斜。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/meander-oxbow",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第二章",
+          "曲流河裁弯取直与牛轭湖演变",
+          "推进曲流发育阶段，观察凹岸侵蚀、凸岸堆积、河颈缩窄、裁弯取直与牛轭湖形成。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/estuary-delta",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第二章",
+          "河口三角洲演变与泥沙沉积动态过程",
+          "调节径流、含沙量与海洋动力，比较河口泥沙输运、沉积和三角洲形态的动态响应。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/senior-alluvial-fan-formation",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第二章",
+          "冲积扇的形成",
+          "观察河流出山口的地形和来流，调整水沙条件辨认沉积变化，并用扇形特征解释真实案例。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/senior-landform-processes",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第二章",
+          "侵蚀与溶蚀、堆积与沉积",
+          "在流水与风力双沙盘中观察侵蚀、溶蚀与堆积，逐步比较物质的移走、搬运和留下，辨认沟槽、溶洞、滴石与扇形堆积。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/river-terrace",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第二章",
+          "河流阶地形成",
+          "推进五个演化阶段，观察河漫滩在地壳抬升与河流下切作用下转化为多级阶地，并结合实景判读阶地面与阶地坡。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/frontal-cyclone",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第三章",
+          "锋面气旋立体空间结构",
+          "播放锋面气旋演变过程，定位气流、冷锋、暖锋与形成机制，比较两类锋面的抬升和降水特征。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/typhoon-formation-structure",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第三章",
+          "台风形成与结构探究",
+          "调节海温、水汽与对流，探究台风形成条件；切换形成条件、结构剖面与台风眼，观察气流、云层和降水的空间分布。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/terrain-rain-foehn",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第三章",
+          "地形雨与焚风",
+          "拖动湿润气流越岭进程，联动观察海拔、温度、湿度和水汽变化，并比较太行山、阿尔卑斯山、夏威夷与毛辛拉姆的典型案例。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/pressure-wind-belts",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第三章",
+          "气压带和风带的形成",
+          "分步推演地球受热与自转条件下的气压带和风带形成，联动局部环流与全球分布视图。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/three-cell-circulation",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第三章",
+          "三圈环流 3D 实验",
+          "旋转地球并分步观察低纬、中纬和高纬环流，联动理解气压带、风带与近地面风向的全球分布。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/land-water-relationships",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第四章",
+          "陆地水体的相互关系",
+          "比较丰水期与枯水期的河流、湖泊和地下水相互补给，观察雨水、积雪和冰川融水来源，并通过五个案例验证水位变化、补给方向与湖泊调蓄。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/groundwater-system",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第四章",
+          "潜水与承压水地下系统模型",
+          "在地下含水层剖面中调节降水补给与抽水强度，比较潜水、承压水、水位变化与地下水流动。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/global-ocean-currents",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第四章",
+          "全球洋流 2D 与 3D 双视图实验",
+          "在二维世界地图与三维地球间同步观察全球暖流、寒流、环流规律和季风洋流，比较流向、分布及其地理影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/sea-air-interaction",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第四章",
+          "海气相互作用",
+          "观察海洋与大气之间的水分、热量交换及风生洋流，探究上升流、营养盐与海洋生物的联系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/sea-temperature-walker-circulation",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第四章",
+          "沃克环流与厄尔尼诺、拉尼娜",
+          "对比正常、厄尔尼诺与拉尼娜情景中的赤道太平洋海温、信风、上升流和降水变化，理解海气相互作用与沃克环流。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/volcanic-island-birth",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第五章",
+          "火山岛的新生",
+          "切换火山造岛与裸岩变绿岛两种观察模式，结合视频、地质剖面和植被标注，探究地貌、土壤与生物相互作用及原生演替。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/natural-zones-latitude",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第五章",
+          "陆地自然带由赤道到两极的地域分异",
+          "沿纬度观察陆地自然带由赤道到两极的更替，比较热量、水分、植被景观与纬向地带性。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/mountain-vertical-natural-zones",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第五章",
+          "山地垂直自然带谱动态解析",
+          "调节纬度、坡向与山体高度，观察山地垂直自然带的分布与变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/snowline-treeline-altitude",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 1 · 第五章",
+          "雪线与林线海拔高度分布规律",
+          "比较纬度、气温和降水对雪线与林线海拔高度的影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/traditional-industry-transformation",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 2 · 第二章",
+          "传统工业区衰落与转型路径",
+          "沿鲁尔区历史进程观察传统工业区的形成、衰落与转型，比较产业结构、环境治理和区域再发展。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/river-basin-cascade-development",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 2 · 第四章",
+          "流域梯级开发剖面动态模型",
+          "调节流域梯级开发方案，观察水库剖面、发电与流域协调利用。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/hydro-junction",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 2 · 第四章",
+          "水利枢纽与水电站",
+          "在三维河谷中探究坝址选择、水利枢纽组成、五级船闸与水力发电，调节水头和流量，观察综合效益与环境影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/interbasin-water-transfer",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 2 · 第四章",
+          "跨流域调水工程路线走势及剖面解析",
+          "对照调水路线与地形剖面，分析跨流域调水工程的条件和影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/industry-flying-geese",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 2 · 第四章",
+          "产业转移“雁行模式”推演",
+          "在东亚区域地图中切换三个历史阶段，观察产业梯次转移、区域角色升级与推拉因素。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/global-industry-transfer",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 2 · 第四章",
+          "全球产业转移路径与动力机制",
+          "在二维路径与三维地球间切换产业转移阶段，分析成本、市场、技术和政策等推拉因素。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/nuclear-pwr",
+        [
+          "未解锁",
+          "高中地理 · 选择性必修 3 · 第二章",
+          "压水堆核电站",
+          "通过三维厂区、三回路与剖面观察核能发电，调节功率、冷却和温排水，结合选址、安全屏障与能源权衡开展问题研究。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-contour-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "等高线露营选址",
+          "从 2016 年江苏高考地理第 3 题进入三维沙盘，切换候选营地、查看风险和调节剖面海拔，练习用等高线判断地形与选址。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-enso-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "沃克环流与厄尔尼诺",
+          "从 2023 年北京高考地理第 5、6 题进入赤道太平洋海气剖面，比较正常、厄尔尼诺与拉尼娜情景下的气流、海流和云雨。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-peatland-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "雨养型泥炭湿地的发育",
+          "从 2024 年全国新课标卷地理第 37 题进入三维湿地剖面，比较洼地汇水、泥炭填平和隆起雨养三个阶段的径流、养分与水源。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-salt-diapir-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "滨里海盆地的盐底辟构造",
+          "从 2024 年河北高考地理第 19 题进入滨里海盆地剖面，观察盐层从沉积、受压上拱到穿入砂岩的过程，找出有利于油气成藏的位置。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-yellow-river-relief-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "黄河浮雕的形成与泥沙沉降",
+          "结合 2025 年广东高考地理第 19 题，观察流水如何雕刻黄河崖壁，用阶地黄土推断浮雕形成的年代，再比较不同粒径泥沙的沉降速度。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-solar-shadow-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "太阳视运动与日影轨迹（模拟题）",
+          "围绕 2026 年高考地理模拟题第 14 题，在三维天球上追踪太阳和杆影，切换夏至、春秋分、冬至和极昼情景，比较太阳高度角与日影方向。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-coastal-breeze-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "海陆风与氦气球轨迹",
+          "结合 2022 年全国乙卷地理第 9–11 题，在不同时刻放飞氦气球，观察风向随高度的变化，从气球转弯的轨迹推断释放时间。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-frontal-inversion-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "锋面气旋与锋面逆温",
+          "从 2021 年江苏高考地理第 3–5 题的天气图进入三维锋面剖面，对照四个站点的气温垂直分布，判断哪里最可能出现逆温。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-density-current-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "高盐潟湖与双向密度流",
+          "结合 2023 年山东高考地理第 6、7 题，调节马德雷湖的盐度，观察潟湖与外海之间表层和底层的水流如何随密度差改变方向。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-fault-terrace-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "断层错断四级河流阶地",
+          "结合 2023 年河北高考地理第 14–16 题，对照断层两侧四级河流阶地的高程，用各级阶地的错距推断断层的活动过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-foehn-cloud-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "小海坨山半山腰云与焚风",
+          "结合 2021 年湖南高考地理第 12–14 题，追踪越过小海坨山的气流，观察焚风与逆温层如何影响半山腰云带的形成。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-caldera-island-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "古锡拉岛破火山口与环形群岛",
+          "从 2024 年山东高考地理第 10–12 题进入古锡拉岛剖面，依次观察火山喷发、岩浆房排空和岛屿中心塌陷，解释环形群岛的由来。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-karst-cave-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "喀斯特溶洞发育与化石断代",
+          "结合 2024 年 6 月浙江高考地理第 5、6 题，比较四处岩层和地下水条件，判断溶洞可能出现的位置，再用大熊猫化石推断沉积年代。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-canopy-radiation-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "西双版纳林冠长波辐射",
+          "结合 2024 年广东高考地理第 3、4 题，切换西双版纳热带季雨林的观测月份，对照云雾、林冠长波辐射与大气逆辐射的季节变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-monsoon-upwelling-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "孟加拉湾季风上升流与盐度",
+          "结合 2024 年山东高考地理第 8、9 题，切换孟加拉湾的季风和洋流，观察沿岸上升流如何输送营养盐，比较不同季节的海水盐度。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-estuary-tide-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "长江口盐度变化与潮流水下沟槽",
+          "结合 2025 年 6 月浙江高考地理第 21–23 题，比较丰水期和枯水期近岸与外海的盐度，再观察往复潮流如何塑造水下深槽。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-southern-alps-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "南阿尔卑斯山板块挤压与山脊东移",
+          "结合 2023 年全国乙卷地理第 6–8 题，观察板块挤压形成的南阿尔卑斯山脉，模拟仅受外力作用时两坡侵蚀差异与山脊移动。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-glacier-mice-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "阿拉斯加冰川老鼠苔藓球",
+          "结合 2024 年全国甲卷地理第 6–8 题，追踪苔藓球在阿拉斯加冰面上的滚动，观察它如何获取养分，并从剖面了解其内部的保温作用。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-photovoltaic-daylight-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "新疆光伏绿电送北京与昼夜长短",
+          "结合 2025 年北京高考地理第 4、5 题，移动晨昏线，比较阿勒泰、哈密与北京的昼长和日落时间，分析新疆光伏电力如何补充北京晚高峰用电。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-thermokarst-lake-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "多年冻土热融湖塘演化",
+          "从 2021 年新高考地理热融湖塘专题进入青藏高原冻土剖面，追踪地下冰融化、湖岸坍塌和湖塘演化，观察湖水对周边多年冻土的影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-magma-intrusion-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "背斜断层与岩浆岩侵入时序",
+          "结合 2023 年 1 月浙江地理选考第 13、14 题，观察地层褶皱、断层错位和岩浆侵入，依据岩脉与地层的穿切关系判断地质事件的先后。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-spruce-belt-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "山地垂直带谱与云杉林亚带",
+          "结合 2023 年江苏高考地理第 5、6 题，沿海拔观察南北坡的草原带和云杉林，利用植被分布差异判断坡向与水分条件的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-loutu-soil-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "关中塿土剖面与暖湿黏化层",
+          "结合 2024 年黑吉辽高考地理第 4、5 题，剖开关中盆地的塿土，区分人工堆垫的耕作层与下伏黏化层，推断古土壤形成时的气候。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-populus-oasis-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "西北内流河岸胡杨群落与地下水",
+          "结合 2022 年湖南高考地理第 11–13 题，沿内流河岸观察地下水位和植被分带，追踪胡杨深根提水的过程，解释浅根草本植物如何获得水分。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-pothole-vortex-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "涪江急流旋涡与基岩壶穴",
+          "从 2024 年北京高考地理第 5 题进入四川涪江河床，观察急流旋涡带动砾石磨蚀基岩的过程，用剖面解释壶穴为何口小肚大、内壁光滑。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-geography/geo-north-atlantic-cyclone-paper-3d",
+        [
+          "未解锁",
+          "高考真题",
+          "北大西洋超强气旋与暖流",
+          "结合 2022 年广东高考地理第 1、2 题，观察西风与极地东风在极锋附近交汇，对比北大西洋和北太平洋，分析暖流与超强气旋的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ]
+    ]
+  },
+  "高中生物": {
+    "url": "https://qingyelab.com/courseware/senior-biology",
+    "total": "86",
+    "free": "2",
+    "cards": [
+      [
+        "https://qingyelab.com/courseware/senior-biology/dna-replication",
+        [
+          "免费",
+          "必修二 · 遗传与进化 · 第三章",
+          "DNA 的复制",
+          "观察 DNA 解旋、互补配对和子链延伸，理解半保留复制与遗传信息传递。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/nerve-impulse",
+        [
+          "免费",
+          "选择性必修一 · 稳态与调节 · 第二章",
+          "兴奋在神经纤维上的传导",
+          "观察有髓神经纤维上兴奋的传导，联动查看钠钾离子跨膜运动、膜电位变化与动作电位曲线。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/protein-structure-function",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第二章",
+          "肽链延长：形成肽键",
+          "拖动时间轴观察氨基酸送达、肽键形成与肽链转移，区分成键后的肽链转移和随后 tRNA、mRNA 的移位过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/protein-structure-levels",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第二章",
+          "蛋白质的结构层次",
+          "按人教版必修一第 2 章第 4 节逐级展示氨基酸脱水缩合（一级）、α-螺旋与 β-折叠（二级）、单链三维球状亚基（三级）与 2α+2β 血红蛋白四聚体携氧（四级），支持 3D 拖动观察、拆解亚基及 Glu6→Val 突变与高温变性对照。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/protein-secretion",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第三章",
+          "分泌蛋白的合成与运输",
+          "追踪分泌蛋白从核糖体、内质网到高尔基体和细胞膜的运输，理解细胞器分工协作。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/cell-nucleus",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第三章",
+          "细胞核——系统的控制中心",
+          "观察核膜、核孔、染色质和核仁，追踪物质进出与遗传信息表达，理解细胞核的结构与功能。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/axolotl-nuclear-transfer",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第三章",
+          "美西螈核移植",
+          "追踪供体细胞核，比较不同核来源与培养后体色的关系，理解细胞核在遗传中的作用。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/newt-egg-constriction",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第三章",
+          "蝾螈受精卵横缢实验",
+          "观察横缢后两侧卵裂及细胞核通过前后的变化，探究细胞核对正常分裂和发育的作用。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/amoeba-nuclear-transfer",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第三章",
+          "变形虫切割与核移植",
+          "比较含核与无核部分的生命活动，观察移核后的恢复，理解细胞核与细胞质的相互依存。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/acetabularia-grafting",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第三章",
+          "伞藻嫁接与核移植",
+          "对照伞藻嫁接和核移植过程，追踪含核假根与供体核，探究再生帽形与核来源的关系。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/cytoplasmic-streaming",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第三章",
+          "观察叶绿体和细胞质流动",
+          "模拟显微观察叶绿体与细胞质流动，追踪叶绿体的位置与流动方向。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/plant-osmosis",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第四章",
+          "植物细胞的吸水和失水",
+          "观察植物细胞吸水、失水、质壁分离与复原，探究外界溶液浓度对水分进出的影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/membrane-permeability",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第四章",
+          "通过模拟实验探究膜的透性",
+          "比较半透膜、纱布及不同浓度条件下的液面变化，探究渗透作用的条件。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/endocytosis-exocytosis",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第四章",
+          "胞吞与胞吐",
+          "并排观察胞吞、胞吐的膜形变、囊泡形成与融合，追踪物质的运输过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/enzyme-activity",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第五章",
+          "酶的作用与活性影响因素",
+          "对比温度、pH 等条件下的酶促反应，理解酶的作用、专一性及活性影响因素。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/atp",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第五章",
+          "细胞的能量“货币” ATP",
+          "追踪 ATP 合成、流通、水解做功与再生，结合主动运输、生物发光和抑制合成对照，理解 ATP 的结构、供能耦合与动态平衡。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/cellular-respiration",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第五章",
+          "细胞呼吸的过程",
+          "观察细胞呼吸各阶段的物质变化与能量释放，对比不同供氧条件下的呼吸过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/photosynthesis",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第五章",
+          "光合作用的过程",
+          "联动观察光反应与碳反应，对比光照和二氧化碳条件，理解光合作用的物质与能量转化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/mitosis",
+        [
+          "未解锁",
+          "必修一 · 分子与细胞 · 第六章",
+          "细胞增殖与有丝分裂",
+          "从洋葱根尖观察植物细胞有丝分裂，联动演示 DNA 复制、染色体均等分配与细胞板形成，比较各阶段染色体和核 DNA 数量。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/mendel-hybridization",
+        [
+          "未解锁",
+          "必修二 · 遗传与进化 · 第一章",
+          "孟德尔杂交实验",
+          "通过单性状杂交、F₁ 自交和 F₂ 抽样统计，观察显隐性与性状分离。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/mendel-test-cross",
+        [
+          "未解锁",
+          "必修二 · 遗传与进化 · 第一章",
+          "测交：用子代判断亲本基因型",
+          "比较 AA × aa 和 Aa × aa 的测交结果，用子代表现型推断亲本基因型。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/independent-assortment",
+        [
+          "未解锁",
+          "必修二 · 遗传与进化 · 第一章",
+          "自由组合定律",
+          "观察两对遗传因子的独立分离、配子结合与 16 格棋盘，比较理论比例和模拟样本。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/meiosis",
+        [
+          "未解锁",
+          "必修二 · 遗传与进化 · 第二章",
+          "减数分裂",
+          "联动观察联会、交叉互换、同源染色体分离与姐妹染色单体分离，比较染色体和核 DNA 数量变化，探究遗传多样性。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/pneumococcus-transformation",
+        [
+          "未解锁",
+          "必修二 · 遗传与进化 · 第三章",
+          "肺炎链球菌的转化实验",
+          "按人教版必修二第 3 章第 1 节联动呈现格里菲思体内四组小鼠对照与艾弗里体外减法原理五组酶解对照，动态演示加热致死 S 型菌、多糖荚膜形成、DNA 酶解断裂及菌落生长，还原“转化因子即 DNA”的证据链。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/phage-infection",
+        [
+          "未解锁",
+          "必修二 · 遗传与进化 · 第三章",
+          "噬菌体侵染细菌的实验",
+          "按人教版必修二第 3 章第 1 节呈现赫尔希和蔡斯 ³²P（标记 DNA）与 ³⁵S（标记蛋白质外壳）双组同位素示踪实验，动态演示吸附注入、搅拌分离、双离心管分层检测与子代裂解释放，支持保温过短、保温过长与搅拌不充分三大误差对照。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/genetic-translation",
+        [
+          "未解锁",
+          "必修二 · 遗传与进化 · 第四章",
+          "遗传信息的翻译 · 游离核糖体",
+          "拖动时间轴观察游离核糖体的起始装配、密码子配对、肽链延长与终止释放，联动查看 tRNA 转运、模板移位和短肽形成。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/alveolar-gas-exchange",
+        [
+          "未解锁",
+          "选择性必修一 · 稳态与调节 · 第一章",
+          "肺泡与气体交换",
+          "观察肺泡与毛细血管之间的气体交换，对比分压差变化，理解结构与功能相适应。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/synaptic-transmission",
+        [
+          "未解锁",
+          "选择性必修一 · 稳态与调节 · 第二章",
+          "突触传递",
+          "观察化学突触中的递质释放、扩散与受体结合，对比兴奋性、抑制性突触后电位，探究阻断钙离子通道的影响。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/blood-glucose",
+        [
+          "未解锁",
+          "选择性必修一 · 稳态与调节 · 第三章",
+          "血糖平衡的调节",
+          "对比进食、空腹与胰岛素作用减弱，联动观察胰岛分泌、血液运输、靶器官响应及血糖负反馈。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/humoral-immunity",
+        [
+          "未解锁",
+          "选择性必修一 · 稳态与调节 · 第四章",
+          "体液免疫",
+          "观察抗原识别、B 细胞增殖分化与抗体作用，探究体液免疫和免疫记忆。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/cell-mediated-immunity",
+        [
+          "未解锁",
+          "选择性必修一 · 稳态与调节 · 第四章",
+          "细胞免疫",
+          "观察细胞毒性 T 细胞识别并清除靶细胞，理解细胞免疫的过程与作用。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/auxin-light-regulation",
+        [
+          "未解锁",
+          "选择性必修一 · 稳态与调节 · 第五章",
+          "植物生长素与光调控",
+          "对比单侧光与均匀光下的向光性，联动观察生长素分布、细胞伸长与幼苗明暗发育。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/population-growth",
+        [
+          "未解锁",
+          "选择性必修二 · 生物与环境 · 第一章",
+          "种群数量的变化",
+          "对照 J 型与 S 型增长，调整环境容纳量 K，观察种群数量与增长速率的变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/community-succession",
+        [
+          "未解锁",
+          "选择性必修二 · 生物与环境 · 第二章",
+          "群落的演替",
+          "观察弃耕田的次生演替，追踪草本、灌木和乔木的定居、生长与遮阴，理解群落结构的变化。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/energy-flow",
+        [
+          "未解锁",
+          "选择性必修二 · 生物与环境 · 第三章",
+          "生态系统的能量流动",
+          "观察太阳能输入、营养级传递与分解散失，比较传递效率，区分同化能与摄入能量。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/greenhouse-eco-farm-v2",
+        [
+          "未解锁",
+          "选择性必修二 · 生物与环境 · 第三章",
+          "生态农业 · 智能温室",
+          "探索补光、CO₂ 施肥、温度管理、水肥一体化与沼气循环，联动三维温室，理解生态农业的物质循环和能量多级利用。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/sewage-bio-treatment",
+        [
+          "未解锁",
+          "选择性必修二 · 生物与环境 · 第三章",
+          "污水处理 · 生物处理段",
+          "走进三维污水处理厂：通过 12 个工序认识 A²O 活性污泥法、微生物脱氮除磷、污泥回流，以及厌氧消化产沼气。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/biodiversity-conservation",
+        [
+          "未解锁",
+          "选择性必修二 · 生物与环境 · 第四章",
+          "生物多样性保护",
+          "对比连续生境、道路分割与生态廊道，追踪动物通行，理解生物多样性保护与长期监测。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/fruit-wine-vinegar",
+        [
+          "未解锁",
+          "选择性必修三 · 生物技术与工程 · 第一章",
+          "果酒与果醋的制作",
+          "用双瓶对照观察果酒与果醋的制作，比较供氧条件、物质变化与残糖，区分两类微生物的作用。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/yeast-fermentation",
+        [
+          "未解锁",
+          "选择性必修三 · 生物技术与工程 · 第一章",
+          "果酒发酵——酵母的微观工厂",
+          "观察酵母出芽、糖转化与产气，联动微观过程、发酵现象和检测证据，并比较无接种对照。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/steamed-bun-making",
+        [
+          "未解锁",
+          "选择性必修三 · 生物技术与工程 · 第一章",
+          "制作馒头",
+          "观察和面、发酵、整形醒发与蒸制，联动酵母产气和面筋留气的微观原理，并比较不加酵母的对照。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/fermentation-factory",
+        [
+          "未解锁",
+          "选择性必修三 · 生物技术与工程 · 第一章",
+          "发酵工程 · 啤酒工厂",
+          "探索菌种选育、扩大培养、糖化、灭菌、接种、主发酵、后发酵与灌装等十道工序，联动三维工厂、物料变化和课堂知识。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/craft-beer-brewery",
+        [
+          "未解锁",
+          "选择性必修三 · 生物技术与工程 · 第一章",
+          "精酿啤酒厂",
+          "跟随一罐 IPA 的诞生，探索碾磨、糖化、主发酵、干投酒花、罐装与 CIP 清洗等十四道工序，联动三维设备剖面、酵母发酵原理和工艺条件。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/dairy-factory",
+        [
+          "未解锁",
+          "选择性必修三 · 生物技术与工程 · 第一章",
+          "乳品厂 · 从一滴奶到酸奶",
+          "探索收奶检验、冷却与净乳、标准化与均质、杀菌与冷却、接种与发酵、灌装、冷藏后熟七道工序，通过三维设备剖面和互动对照理解乳品加工与乳酸发酵。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/plant-tissue-culture",
+        [
+          "未解锁",
+          "选择性必修三 · 生物技术与工程 · 第二章",
+          "植物组织培养",
+          "追踪外植体、愈伤组织、芽和根的形成，比较分化条件，理解植物再生过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/gene-engineering",
+        [
+          "未解锁",
+          "选择性必修三 · 生物技术与工程 · 第三章",
+          "基因工程——从基因到蛋白质",
+          "沿目的基因追踪载体构建、导入鉴定与表达，对照连接酶缺失情境，区分筛选和表达证据。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/protein-engineering",
+        [
+          "未解锁",
+          "选择性必修三 · 生物技术与工程 · 第三章",
+          "蛋白质工程",
+          "联动氨基酸序列、三维结构与功能，对照 PETase 和 FAST-PETase，理解蛋白质工程的设计思路与证据。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/gmo-safety-assessment",
+        [
+          "未解锁",
+          "选择性必修三 · 生物技术与工程 · 第四章",
+          "转基因产品，如何评价安全性？",
+          "以虚构产品练习对照取样、证据分析与持续监测，理解安全评价的对象、用途和结论边界。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-action-potential-paper-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "动作电位与离子双驱动力（2026 山东卷第18题）",
+          "以 2026 年山东高考生物第 18 题真实考卷破壁展开三维磷脂双分子层与电压门控 Na⁺/K⁺ 通道，实时对比化学驱动力与电场驱动力在过零瞬间的方向反转，配合手写黑板逐项拆解。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-anhui-7-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "蛙坐骨神经—腓肠肌 Ca²⁺ 依赖性突触传递（2025 安徽卷第7题）",
+          "以 2025 安徽卷生物实体考卷破纸呈现第 7 题：三维还原蛙坐骨神经—腓肠肌标本去除细胞外液 Ca²⁺ 后的突触小泡胞吐阻滞与神经肌肉接头兴奋传递对比，联动手写粉笔黑板逐步剖析。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-beijing-16-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "亚急性甲状腺炎与 HPT 轴摄碘率负反馈（2025 北京卷第16题）",
+          "以 2025 北京卷生物实体考卷破纸呈现第 16 题：三维联动下丘脑—垂体—甲状腺分级调节轴、滤泡破坏释放激素导致 TSH 抑制与摄碘率分离曲线，直观拆解临床检验指标。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-chongqing-17-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "熬夜致胖与昼夜节律神经-体液调控（2025 重庆卷第17题）",
+          "以 2025 重庆卷生物实体考卷破纸呈现第 17 题：三维演示夜间光照经下丘脑 SCN—垂体—肾上腺皮质醇调控脂肪组织 EGR3 基因节律与脂质合成紊乱机制，联动手写板书。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-guangdong-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "双质粒动态开关与莽草酸合成工程菌（2025 广东卷第21题）",
+          "以 2025 广东卷生物实体考卷破纸呈现第 21 题：三维拆解工程菌双质粒温控/诱导动态开关、代谢流分支重定向与莽草酸高效合成路径，配套电泳及质粒图谱互动验证。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-hebei-22-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "转基因衣藻四元融合蛋白定向克隆与镉治理（2025 河北卷第22题）",
+          "以 2025 河北卷生物实体考卷破纸呈现第 22 题：三维演示四元融合蛋白基因定向克隆组装、转基因衣藻表面展示金属结合肽吸附水体 Cd²⁺ 净化全流程与粉笔推导。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-heijiliao-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "香树脂醇合酶同尾酶重组与电泳诱变（2025 黑吉辽蒙卷第25题）",
+          "以 2025 黑吉辽蒙卷生物实体考卷破纸呈现第 25 题：三维直观演示同尾酶酶切连接方向判定、香树脂醇合酶重组载体构建与 PCR 凝胶电泳条带诱变筛选分析。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-hubei-20-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "mRNA-X 肿瘤疫苗与溶酶体逃逸机制（2025 湖北卷第20题）",
+          "以 2025 湖北卷生物实体考卷破纸呈现第 20 题：三维还原脂质纳米颗粒 LNP 递送 mRNA-X 肿瘤疫苗、内涵体/溶酶体逃逸翻译抗原及激活细胞毒性 T 细胞免疫杀伤全过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-hunan-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "栅藻与好氧细菌原始合作降解对硝基苯酚（2025 湖南卷第17题）",
+          "以 2025 湖南卷生物实体考卷破纸呈现第 17 题：三维动态呈现微藻光合放氧供好氧菌矿化对硝基苯酚、细菌产 CO₂ 反哺栅藻的原始合作代谢耦合及生态修复曲线。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-jiangsu-21-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "含类囊体的人工细胞与光反应重建（2025 江苏卷第21题）",
+          "以 2025 江苏卷生物实体考卷破纸呈现第 21 题：三维展示脂质体包裹类囊体构成人工细胞，实时演示光驱动水光解、电子传递链、质子梯度合成 ATP 与 NADPH 驱动固碳。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-shaanjin-17-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "保卫细胞 R 酶竞争与 G 酶调控气孔开度（2025 陕晋青宁卷第17题）",
+          "以 2025 陕晋青宁卷生物实体考卷破纸呈现第 17 题：三维演示保卫细胞光信号下 R 酶竞争结合与 G 酶磷酸化级联、质子泵驱动 K⁺ 内流吸水膨胀开闭气孔全过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-shandong-21-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "高光强光保护双途径与同位素跨细胞器示踪（2025 山东卷第21题）",
+          "以 2025 山东卷生物实体考卷破纸呈现第 21 题：三维联动叶绿体热耗散 NPQ 与光呼吸跨过氧化物酶体—线粒体双途径光保护机制及同位素碳氮示踪流向分析。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-sichuan-19-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "拉索西丁核糖体阻断与定向克隆（2025 四川卷第19题）",
+          "以 2025 四川卷生物实体考卷破纸呈现第 19 题：三维呈现新型抗菌肽拉索西丁靶向阻断细菌核糖体翻译通道机制，并交互演练抗性基因定向克隆引物与酶切位点设计。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-2025-yunnan-19-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "TENS 经皮电刺激镇痛与脊髓闸门控制（2025 云南卷第19题）",
+          "以 2025 云南卷生物实体考卷破纸呈现第 19 题：三维可视化脊髓背角粗/细传入纤维、抑制性中间神经元释放递质关闭痛觉上传闸门的神经回路与电位脉冲传播。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-national-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "干旱 ABA 闭气孔与光合呼吸碳内循环（2026 全国理综第30题）",
+          "以 2026 全国理综生物实体考卷破纸呈现第 30 题：三维演示干旱胁迫下脱落酸 ABA 诱导气孔关闭、胞间 CO₂ 下降时线粒体呼吸 CO₂ 回流叶绿体碳内循环的动态平衡。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-anhui-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "¹³¹I 示踪甲状腺分级调节与自身免疫甲亢（2026 安徽卷第18题）",
+          "以 2026 安徽卷生物实体考卷破纸呈现第 18 题：三维动态对比正常人与自身免疫甲亢患者 ¹³¹I 甲状腺摄取率、TRH/TSH 分级负反馈失衡与受体刺激抗体作用位点。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-auxin-polar-beijing-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "生长素极性运输与 ¹⁴C-IAA 示踪实验（2026 北京卷第18题）",
+          "以 2026 北京卷生物实体考卷破纸呈现第 18 题：三维演示胚芽鞘切段形态学上端至下端 ¹⁴C-IAA 极性运输、PIN 载体基部极性定位及突变体 pn 对照琼脂块放射性测定。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-potassium-channel-beijing-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "植物低钾响应与 T1 通道磷酸化激活（2026 北京卷第17题）",
+          "以 2026 北京卷生物实体考卷破纸呈现第 17 题：三维还原拟南芥根细胞低钾胁迫下钙信号激活 CB1/CB9-L 激酶磷酸化开启 T1 钾离子通道，并直观验证基因功能冗余性。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-chongqing-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "黄瓜果皮光合作用与 ¹⁴C 同位素示踪（2026 重庆卷第16题）",
+          "以 2026 重庆卷生物实体考卷破纸呈现第 16 题：三维剖视黄瓜果皮叶绿体固定果肉呼吸释放 CO₂ 与外部光合协同机制，动态追踪 ¹⁴C 标记有机物向果肉的转运分配。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-fujian-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "摘穗诱导玉米叶片衰老与库源失衡机制（2026 福建卷第19题）",
+          "以 2026 福建卷生物实体考卷破纸呈现第 19 题：三维呈现摘穗后玉米植株库源关系逆转、叶片糖分反馈积累抑制光合基因表达、叶绿素降解与活性氧加速衰老的完整通路。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-gansu-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "日光诱导叶绿素荧光与 An-SIF 光合模型（2026 甘肃卷第17题）",
+          "以 2026 甘肃卷生物实体考卷破纸呈现第 17 题：三维演绎叶绿素吸收光能沿光化学猝灭、热耗散与日光诱导叶绿素荧光 SIF 三条通道的能量分配及 An-SIF 定量模型。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-guangdong-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "热应激热记忆与神经-体液双支路调节（2026 广东卷第18题）",
+          "以 2026 广东卷生物实体考卷破纸呈现第 18 题：三维展示高温预适应诱发下丘脑神经-体液双支路调控、热休克蛋白与表观遗传热记忆形成机制，联动板书逐步剖析。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-guangxi-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "dCas9-Q 靶向甲基化开关与异丁醇工程菌（2026 广西卷第21题）",
+          "以 2026 广西卷生物实体考卷破纸呈现第 21 题：三维拆解 dCas9-Q 融合甲基化酶精准沉默竞争支路启动子、引导丙酮酸代谢流高效合成异丁醇的表观工程调控回路。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-guizhou-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "肾综合征出血热与免疫水盐稳态失衡（2026 贵州卷第18题）",
+          "以 2026 贵州卷生物实体考卷破纸呈现第 18 题：三维演示汉坦病毒侵染引发毛细血管通透性激增、抗利尿激素与醛固酮联动代偿及体液免疫应答清除病毒全过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-hebei-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "线粒体 M 蛋白与植物镉耐受性机制（2026 河北卷第19题）",
+          "以 2026 河北卷生物实体考卷破纸呈现第 19 题：三维展示线粒体内膜丙酮酸转运蛋白 M 维持有氧呼吸三羧酸循环、驱动谷胱甘肽与植物螯合肽合成液泡区隔化解毒 Cd²⁺。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-heijiliao-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "肿瘤劫持神经—免疫反射弧机制（2026 黑吉辽蒙卷第23题）",
+          "以 2026 黑吉辽蒙卷生物实体考卷破纸呈现第 23 题：三维呈现肿瘤微环境激活感觉神经—中枢—交感神经反射弧释放去甲肾上腺素抑制免疫杀伤，及靶向阻断治疗策略。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-henan-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "4αGT 重组表达载体与电泳产酶分析（2026 河南卷第21题）",
+          "以 2026 河南卷生物实体考卷破纸呈现第 21 题：三维演练 4α-葡聚糖转移酶基因 PCR 扩增引物配对、双酶切定向插入表达载体及重组菌电泳验证与高效催化产酶流程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-hubei-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "ABE 碱基编辑精准修复 CaMKIIδ 基因（2026 湖北卷第22题）",
+          "以 2026 湖北卷生物实体考卷破纸呈现第 22 题：三维微距还原腺嘌呤碱基编辑器 ABE 在不切断双链 DNA 前提下将 A·T 精准转换为 G·C 修复 CaMKIIδ 氧化位点的分子机制。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-saline-aba-photo-hunan-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "盐碱胁迫、ABA 与净光合速率调控（2026 湖南卷第17题）",
+          "以 2026 湖南卷生物实体考卷破纸呈现第 17 题：三维交互对比盐碱胁迫下外源 ABA 与合成抑制剂处理对葡萄幼苗气孔导度、胞间 CO₂ 及净光合速率的双向调控效应。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-jiangsu-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "C₄ 植物 CO₂ 浓缩机制与亚细胞酶定位（2026 江苏卷第21题）",
+          "以 2026 江苏卷生物实体考卷破纸呈现第 21 题：三维剖视叶肉细胞 PEP 羧化酶初固定与维管束鞘细胞叶绿体脱羧释放高浓度 CO₂ 泵给 Rubisco 的花环结构分工。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-meiosis-gel-jiangxi-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "减数分裂异常与 PCR 电泳图谱推理（2026 江西卷第16题）",
+          "以 2026 江西卷生物实体考卷破纸呈现第 16 题：三维同步演示二倍体母本与异源四倍体父本减数分裂Ⅰ/Ⅱ同源染色体分离异常与子代多倍体 PCR 凝胶电泳条带一一对应。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-shaanjin-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "捕光复合体装配与 L 蛋白双功能调控（2026 陕晋青宁卷第17题）",
+          "以 2026 陕晋青宁卷生物实体考卷破纸呈现第 17 题：三维演示类囊体膜捕光复合体 LHC 装配过程与 L 蛋白在叶绿素合成及复合物稳定中的双功能分子调控机制。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-agrivoltaic-photo-sichuan-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "农光互补光强调控与光合日变化（2026 四川卷第16题）",
+          "以 2026 四川卷生物实体考卷破纸呈现第 16 题：三维动态模拟光伏板遮荫缓和午间强光高温、减轻作物光合午休现象，并联动对比不同灌溉条件下的净光合日曲线与产量预测。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-cat-coat-gel-sichuan-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "猫毛色复等位基因与 PCR 电泳判定（2026 四川卷第12题）",
+          "以 2026 四川卷生物实体考卷破纸呈现第 12 题：三维联动伴性/常染色体猫毛色复等位基因插入片段差异、家系遗传推演与 PCR 琼脂糖凝胶电泳条带大小快速判型。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-tianjin-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "谷氨酰胺与血管内皮细胞血压调控（2026 天津卷第15题）",
+          "以 2026 天津卷生物实体考卷破纸呈现第 15 题：三维呈现谷氨酰胺转运入血管内皮细胞经代谢促 NO 合成酶释放 NO 舒张血管平滑肌、实现血压稳态反馈调控的完整通路。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-yunnan-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "UW4 无痕基因编辑与两次同源重组（2026 云南卷第21题）",
+          "以 2026 云南卷生物实体考卷破纸呈现第 21 题：三维动态演示自杀质粒介导细菌染色体第一次单交换整合与蔗糖反筛第二次同源重组切除抗性标记的无痕敲除全过程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-zhejiang-jan-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "农杆菌介导转 Gpd 基因与甘油发酵（2026 浙江1月第24题）",
+          "以 2026 浙江 1 月选考生物实体考卷破纸呈现第 24 题：三维展示 Ti 质粒 T-DNA 农杆菌转化导入 Gpd 基因、调控酵母糖酵解碳流定向高效发酵产甘油的细胞工程全流程。",
+          "打开互动网页",
+          "→"
+        ]
+      ],
+      [
+        "https://qingyelab.com/courseware/senior-biology/bio-zhejiang-jun-2026-3d",
+        [
+          "未解锁",
+          "高考真题 · 高考真题",
+          "叶绿体—线粒体跨细胞器 ATP 穿梭（2026 浙江6月第22题）",
+          "以 2026 浙江 6 月选考生物实体考卷破纸呈现第 22 题：三维微距呈现光下叶绿体经苹果酸—草酰乙酸穿梭向线粒体输出还原力与 ATP 协同维持暗反应能量平衡机制。",
+          "打开互动网页",
+          "→"
+        ]
+      ]
+    ]
+  }
+}
